@@ -34,9 +34,9 @@ The game opens full screen. Press **F11** for a window, and use **Quit** on the 
 
 ## Ways to play
 
-- **Campaign.** Cross five sectors on a star map, with the enemy fleet close behind. Choose your route through battles, shipyards, salvage and distress calls, and destroy the command ship at the end of each sector. Damage lasts between battles. If you lose your ship the campaign ends, but your designs and unlocked ships carry over to the next one.
+- **Campaign.** Cross five sectors on a star map, with the enemy fleet close behind. Choose your route through battles, shipyards, salvage and distress calls, and destroy the command ship at the end of each sector. Damage lasts between battles. If you lose your ship the campaign ends, but your designs and unlocked ships carry over to the next one. Win, and you open the next of five levels, with larger maps, tougher fleets and a better ship to start in.
 - **Survivors.** One small ship against wave after wave. Collect glowing crates and pick one of three upgrades each time. Every fifth wave brings a boss, and from wave 8 you attack enemy space stations too. Choose Easy, Normal, Hard or Brutal.
-- **Co-op with friends.** Two to four players on the same side, over the internet, in fleet battles or survivors.
+- **Co-op with friends.** Two to four players on the same side, over the internet, in the campaign, fleet battles or survivors.
 - **Quick battles.** *Break a capital ship*, *Fleet battle*, *Clash of titans* and *Fight the aliens* drop you straight into the action.
 
 ## What's in the game
@@ -46,7 +46,8 @@ The game opens full screen. Press **F11** for a window, and use **Quit** on the 
 - **Eight kinds of weapon.** Gatlings, close-in guns, lasers, ion beams, missiles, torpedoes, mass drivers that shoot right through a ship, and nuclear missiles.
 - **A shipyard.** Buy ready-made ships, change them, or build your own part by part. Parts sell for what they cost, so experiment freely.
 - **Four alien races.** The Ushari heal themselves and fire swarms of missiles. The Korrad have no shields, thick armour and a habit of charging. The Sethyn have strong shields and brittle hulls. The Tally never stop launching drones.
-- **The ANDY.** A tractor beam mine that drags enemy ships in and draws their fire. Its reactor blows when they destroy it, so keep your distance.
+- **Enemy stations.** Huge bases with guns all round that keep launching ships. You'll find them in survivors and on the campaign map.
+- **The ANDY.** A tractor beam mine that drags enemy ships in and draws their fire. Its reactor blows when they destroy it, so keep your distance. Get one as an upgrade in survivors, or fit an ANDY bay at a shipyard.
 - **Hyperspace.** Jump across the battlefield, or ram straight through the enemy as a last resort.
 - **Self-destruct.** Sirens, a ten-second countdown and a very large bang.
 
@@ -96,6 +97,8 @@ One of you hosts, and the game runs on that person's computer. **Everyone needs 
 3. Once everyone is in, pick the battle and start it.
 
 **If a friend can't connect,** your router may not have opened the way in. Open UDP port 24680 to your computer in the router's settings, or have everyone join a private network such as [Tailscale](https://tailscale.com) and type the address friends should use.
+
+**The campaign together.** You share one map and vote on where to jump. You each have your own ship, credits and shipyard. If your ship is lost but the others get through, you get it back damaged. The campaign ends if you're all lost in the same battle. It's saved on the host's computer, so the same person should host next time.
 
 **Survivors together.** You each have your own ship and upgrades. Any crate gives everyone a choice of three, with 20 seconds to pick. Lost ships come back when the wave is beaten, and the run ends if everyone is lost at once.
 
