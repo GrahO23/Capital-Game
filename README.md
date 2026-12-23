@@ -60,13 +60,14 @@ Two to four of you can play the campaign, survivors or skirmish online, together
 
 - **130 ships, bosses and stations** from ten races, and you can fly every one of them in skirmish and test mode.
 - **Twenty kinds of weapon.** Gatlings, lasers, ion beams, missiles, torpedoes, mass drivers and nukes, plus twelve special weapons: spear a ship on a harpoon and swing it into its friends, open a black hole, turn an enemy's guns on its own fleet, or fire a beam that goes through everything in line.
-- **Fifteen ship systems,** including a cloak, a blink drive, boarding pods that capture crippled enemies, and a phoenix core that brings you back from the dead.
+- **Fifteen ship systems,** including a cloak, a blink drive, boarding pods that try to capture crippled enemies, and a phoenix core that brings you back from the dead.
 - **Nine alien races,** each with its own ships and its own way of fighting.
 - **Eight space stations,** from a shipyard building a giant while you fight to a siege gun with one enormous cannon.
 - **The ANDY,** a tractor beam mine that drags enemy ships into a heap and draws their fire.
 - **Hyperspace:** jump across the battlefield, or ram straight through the enemy as a glorious last resort.
 - **Self-destruct:** sirens, a ten-second countdown, and a very large bang.
 - **Eight star systems** to fight in, with lava worlds, ringed giants, nebulas and a black hole.
+- **Fifteen synth battle tracks,** with special ones for capital ships and bosses.
 - **Recap and leaderboard** after every game, with titles for the best and the worst flying.
 - **Test mode:** bring in anything, fly anything, and see what happens.
 - **Change any key** to suit you.
@@ -125,7 +126,7 @@ The game opens full screen. Press **F11** for a window, and use **Quit** on the 
 |---|---|
 | **System** | Windows 10 or 11, 64-bit |
 | **Graphics** | A card that supports DirectX 12. The biggest battles need a good one |
-| **Storage** | About 1.1 GB free while you unpack it. The download is about 471 MB |
+| **Storage** | About 1.1 GB free while you unpack it. The download is about 503 MB |
 | **Controls** | Keyboard and mouse |
 | **Co-op** | An internet connection, and the same version of the game for everyone |
 
@@ -152,14 +153,14 @@ There's no Mac download at the moment.
 | J | Hyperspace ram: click a direction. **This destroys your ship.** J again cancels |
 | Mouse wheel or trackpad | Zoom |
 | T | Slow motion (not in co-op) |
-| M | Sound volume |
+| M / N | Sound effects volume / music volume |
 | P / R | Test mode: open the panel / start the same battle again |
 | F11 | Full screen or window |
 | Esc | Pause or menu |
 
 The list at the bottom left of the screen shows which key fires what on your ship. X, B, V, K and O only work if your ship has that system. Gatlings, close-in guns and repair crews work by themselves.
 
-Want different keys? Change any of them under **Controls** on the main menu.
+Want different keys? Change any of them in **Settings**, on the main menu or the pause menu. Full screen, sound and music volume are there too.
 
 ## Play with friends
 
@@ -167,13 +168,13 @@ One of you hosts, and the game runs on that person's computer. **Everyone needs 
 
 **If you were invited**
 
-1. Choose **Play with friends** and type your name.
+1. Choose **Multiplayer** and type your name.
 2. Paste the invitation your friend sent you and press **Join**.
 3. Wait for the host to start. In a skirmish, pick your ship and your side first.
 
 **If you are hosting**
 
-1. Choose **Play with friends**, then **Host a game**. If your computer asks whether Capital may use the network, allow it.
+1. Choose **Multiplayer**, then **Host a game**. If your computer asks whether Capital may use the network, allow it.
 2. Press **Open my game to the internet**, then **Copy**, and send the invitation to your friends. Send a new one each time you host, because the old one stops working.
 3. Once everyone is in, pick skirmish, survivors or the campaign and start it.
 
@@ -196,5 +197,6 @@ One of you hosts, and the game runs on that person's computer. **Everyone needs 
 
 - **Laser sound:** "[PhasingBeam02.wav](https://freesound.org/s/183872/)" by M-RED, licensed under [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/). Changed for this game: converted to another format, with its volume and pitch varied.
 - **Siren sound:** "[Permission to panic?](https://freesound.org/s/263621/)" by deleted_user_2906614, licensed under [Creative Commons Attribution 3.0](https://creativecommons.org/licenses/by/3.0/). Changed for this game: cut to a loop of four whoops, converted to mono and another format, with its volume and pitch varied.
+- **Battle music:** original, made for this game.
 - **Title music:** played with the FluidR3 sound font by Frank Wen, used under the MIT licence.
 - **Engine:** made with [Godot Engine](https://godotengine.org/license), used under the MIT licence.
