@@ -59,7 +59,7 @@ The game opens full screen. Press **F11** for a window, and use **Quit** on the 
 | A / D | Turn |
 | Z / C | Slide sideways |
 | Shift | Speed boost, up to 4 seconds |
-| Mouse | Aim |
+| Mouse | Aim. A faint amber outline marks your target: the enemy nearest the mouse |
 | Left button | Lasers |
 | Right button | Ion beams |
 | Space | Missiles |
