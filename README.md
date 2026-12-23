@@ -10,7 +10,7 @@ Start in a tiny corvette. Finish at the helm of a titan. Go alone, or bring up t
 
 ## [⬇ Download the latest version for Windows](https://github.com/GrahO23/Capital-Game/releases/latest)
 
-**Free. No account, no installer.** &nbsp;·&nbsp; [How to install](#download) &nbsp;·&nbsp; [Controls](#controls) &nbsp;·&nbsp; [Play with friends](#play-with-friends) &nbsp;·&nbsp; [Coming next](#coming-next)
+**Free. No account, no installer.** &nbsp;·&nbsp; [How to install](#download) &nbsp;·&nbsp; [Controls](#controls) &nbsp;·&nbsp; [Play with friends](#play-with-friends) &nbsp;·&nbsp; [Every ship](#every-ship-boss-and-station) &nbsp;·&nbsp; [Coming next](#coming-next)
 
 `Space combat` `Ship building` `Destruction` `Roguelike campaign` `Wave survival` `Online co-op` `Singleplayer`
 
@@ -77,6 +77,14 @@ Two to four of you can play the campaign, survivors or fleet battles together on
 | **Tally** | Lopsided machines that never stop launching drones |
 
 ![The four alien races](images/alien-races.jpg)
+
+---
+
+## Every ship, boss and station
+
+All 130 of them, race by race and all to the same scale. This is the line-up in version 0.39, which is about to be released. Click the picture to see it full size.
+
+[![Every ship, boss and station in Capital, by race and to the same scale](images/every-ship-small.jpg)](images/every-ship.jpg)
 
 ---
 
