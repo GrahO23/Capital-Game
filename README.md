@@ -1,21 +1,107 @@
-# Capital
+![A dreadnought's reactor goes up, and the shock wave catches the ships around it](images/reactor-blast.jpg)
 
-Command a warship in top-down space battles where ships really come apart. Burn through armour, shear off engines, crack a reactor and watch the shock wave take the neighbours with it. Start in a small corvette and work your way up to a titan six times the size of a battleship, alone or with up to three friends.
+# CAPITAL
 
-![The bow of a titan, the largest ship in the game](titan.jpg)
+### Big ships. Bigger explosions.
+
+**Take command of a warship and tear the enemy apart, piece by piece.** Capital is a top-down space combat game about huge, battered warships that really break up under fire. Slice off an engine. Cut a cruiser in half. Crack a reactor and watch the blast swallow everything around it.
+
+Start in a tiny corvette. Finish at the helm of a titan. Go alone, or bring up to three friends.
+
+## [⬇ Download the latest version for Windows](https://github.com/GrahO23/Capital-Game/releases/latest)
+
+**Free. No account, no installer.** &nbsp;·&nbsp; [How to install](#download) &nbsp;·&nbsp; [Controls](#controls) &nbsp;·&nbsp; [Play with friends](#play-with-friends) &nbsp;·&nbsp; [Coming next](#coming-next)
+
+`Space combat` `Ship building` `Destruction` `Roguelike campaign` `Wave survival` `Online co-op` `Singleplayer`
+
+---
+
+## About the game
+
+### Every ship can be torn apart
+
+Ships here are more than a health bar. Every engine, gun, shield and sensor on every ship can be damaged, destroyed or sheared clean off, while repair crews race to patch up what's left. Knock out the bridge and a ship drifts as a dead hulk. Breach the reactor and it goes off like a nuclear bomb, and the shock wave doesn't care whose side you're on.
+
+![A titan under fire from a wall of ion beams](images/clash-of-titans.jpg)
+
+### Fight your way across five sectors
+
+Plot a course across the star map with an enemy fleet closing in behind you. Every jump is a choice: pick a fight, raid a station, answer a distress call or limp to a shipyard. Damage stays with you, and at the end of each sector a command ship is waiting.
+
+Lose your ship and the campaign is over, but your designs and unlocked ships carry on to the next one. Win, and a harder campaign opens with a better ship to start in. There are five levels to beat.
+
+![The campaign map, with the enemy fleet closing in from the left](images/campaign-map.jpg)
+
+### Build the ship you want
+
+Buy a ready-made warship, rip it apart and rebuild it, or design your own from the keel up. Parts sell for exactly what they cost, so go ahead and try something ridiculous.
+
+![A titan in the shipyard](images/shipyard.jpg)
+
+### Survive the waves
+
+One small ship. Wave after wave of enemies. Crack open glowing crates, choose one of three upgrades, and grow from a corvette into a monster. Bosses arrive every fifth wave, and from wave 8 you'll be sent to attack enemy space stations. Choose Easy, Normal, Hard or Brutal.
+
+![Attacking an enemy citadel in survivors](images/citadel.jpg)
+
+### Bring your friends
+
+Two to four of you can play the campaign, survivors or fleet battles together online. Share a star map and vote on where to jump, each with your own ship and your own credits. Feeling brave? Turn on friendly fire.
+
+---
+
+## Features
+
+- **Ten human ships to fly,** from the corvette to four giants: the goliath, juggernaut, titan and behemoth. The titan is six times the size of a battleship.
+- **Eight kinds of weapon:** gatlings, close-in guns, lasers, ion beams, homing missiles, shield-piercing torpedoes, mass drivers that shoot right through a ship, and nuclear missiles.
+- **Four alien races,** each with four ships and its own way of fighting.
+- **Enemy space stations** with guns all round that keep launching ships until you bring them down.
+- **The ANDY,** a tractor beam mine that drags enemy ships into a heap and draws their fire.
+- **Hyperspace:** jump across the battlefield, or ram straight through the enemy as a glorious last resort.
+- **Self-destruct:** sirens, a ten-second countdown, and a very large bang.
+- **Eight star systems** to fight in, with lava worlds, ringed giants, nebulas and a black hole.
+
+![A nuclear missile hits home](images/nuclear-missile.jpg)
+
+![Two battleships above a lava world](images/lava-world.jpg)
+
+![An ANDY mine drags in a pack of enemy ships](images/andy-mine.jpg)
+
+### Know your enemy
+
+| Race | What you're up against |
+|---|---|
+| **Ushari** | Living ships that heal themselves and fire swarms of missiles |
+| **Korrad** | Bronze furnaces with no shields, thick armour and a habit of charging |
+| **Sethyn** | Violet crystal, with strong shields, strong lasers and brittle hulls |
+| **Tally** | Lopsided machines that never stop launching drones |
+
+![The four alien races](images/alien-races.jpg)
+
+---
+
+## Coming next
+
+**These are already built and being tested. They are not in the current download, and details may change.**
+
+- **Twelve special weapons.** Spear a ship on a harpoon and swing it into its friends, open a black hole, turn an enemy's guns on its own fleet, or fire a beam that goes through everything in line.
+- **Fifteen ship systems,** including a cloak, a blink drive, boarding pods that capture crippled enemies, and a phoenix core that brings you back from the dead.
+- **Five new enemy races:** crystal ships that bounce lasers back, a plague that raises wrecks, pirates who board you, burning ships that get angrier as you hurt them, and hunters that vanish and strike from behind.
+- **Six new space stations,** from a shipyard building a giant while you fight to a siege gun with one enormous cannon.
+- **Weapon slots in survivors,** so you choose which weapons to stack and which to give up.
+- **Change any key** to suit you.
+
+![The siege gun fires](images/siege-gun.jpg)
+
+![Twelve special weapons](images/special-weapons.jpg)
+
+![Five new enemy races](images/new-races.jpg)
+
+---
 
 ## Download
 
-**[Go to the latest version](https://github.com/GrahO23/Capital-Game/releases/latest)** and pick the file for your computer:
-
-| Your computer | File |
-|---|---|
-| Windows 10 or 11 | **Capital-Windows** |
-| Mac (macOS 11 or later on Apple silicon, 10.15 or later on Intel) | **Capital-Mac**, when one is listed |
-
-They are under **Assets** on that page. Ignore the two "Source code" files, which GitHub adds by itself. The game is free, and there is no account or installer.
-
-### Start it on Windows
+**[Go to the latest version](https://github.com/GrahO23/Capital-Game/releases/latest)**. Under **Assets**, click the file that starts with **Capital-Windows**. The current one is **Capital-Windows-0.24.3.zip**. Ignore the two "Source code" files, which GitHub adds by itself.
 
 1. Right-click the downloaded zip, choose **Extract All**, and open the new folder.
 2. Double-click **Capital**.
@@ -23,33 +109,21 @@ They are under **Assets** on that page. Ignore the two "Source code" files, whic
 
 If Windows blocks the game and there is no **Run anyway** button, your PC has Smart App Control turned on. It makes no exceptions for single apps, so the game won't run while it is on.
 
-### Start it on a Mac
-
-1. Double-click the downloaded zip, then drag **Capital** into your Applications folder.
-2. Double-click **Capital**. Your Mac will say it can't check the app. That appears because this is a home-made game that isn't registered with Apple. Close the message, and don't move the app to the Bin.
-3. Open **System Settings > Privacy & Security**, scroll down to **Security**, and click **Open Anyway**. The button is there for about an hour after you try to open the game.
-4. Enter your Mac password. From then on the game opens normally.
-
 The game opens full screen. Press **F11** for a window, and use **Quit** on the menu to leave.
 
-## Ways to play
+**First time?** Try *Break a capital ship* to learn the weapons, then start a campaign or survivors.
 
-- **Campaign.** Cross five sectors on a star map, with the enemy fleet close behind. Choose your route through battles, shipyards, salvage and distress calls, and destroy the command ship at the end of each sector. Damage lasts between battles. If you lose your ship the campaign ends, but your designs and unlocked ships carry over to the next one. Win, and you open the next of five levels, with larger maps, tougher fleets and a better ship to start in.
-- **Survivors.** One small ship against wave after wave. Collect glowing crates and pick one of three upgrades each time. Every fifth wave brings a boss, and from wave 8 you attack enemy space stations too. Choose Easy, Normal, Hard or Brutal.
-- **Co-op with friends.** Two to four players on the same side, over the internet, in the campaign, fleet battles or survivors.
-- **Quick battles.** *Break a capital ship*, *Fleet battle*, *Clash of titans* and *Fight the aliens* drop you straight into the action.
+### What you need
 
-## What's in the game
+| | |
+|---|---|
+| **System** | Windows 10 or 11, 64-bit |
+| **Graphics** | A card that supports DirectX 12. The biggest battles need a good one |
+| **Storage** | About 1 GB free while you unpack it. The download is about 450 MB |
+| **Controls** | Keyboard and mouse |
+| **Co-op** | An internet connection, and the same version of the game for everyone |
 
-- **Ships that break apart.** Every part can be damaged, destroyed or cut loose, and crews repair what they can in the middle of the fight. Lose the bridge and the ship is a drifting hulk. Lose the reactor and it goes off like a nuclear bomb, hurting everyone nearby.
-- **Giant ships.** Late in the campaign you can buy and fly the goliath, juggernaut, titan and behemoth. They carry heavy ion cannons and fight on after losing a reactor, as long as another still runs. Try *Clash of titans* to fly one straight away.
-- **Eight kinds of weapon.** Gatlings, close-in guns, lasers, ion beams, missiles, torpedoes, mass drivers that shoot right through a ship, and nuclear missiles.
-- **A shipyard.** Buy ready-made ships, change them, or build your own part by part. Parts sell for what they cost, so experiment freely.
-- **Four alien races.** The Ushari heal themselves and fire swarms of missiles. The Korrad have no shields, thick armour and a habit of charging. The Sethyn have strong shields and brittle hulls. The Tally never stop launching drones.
-- **Enemy stations.** Huge bases with guns all round that keep launching ships. You'll find them in survivors and on the campaign map.
-- **The ANDY.** A tractor beam mine that drags enemy ships in and draws their fire. Its reactor blows when they destroy it, so keep your distance. Get one as an upgrade in survivors, or fit an ANDY bay at a shipyard.
-- **Hyperspace.** Jump across the battlefield, or ram straight through the enemy as a last resort.
-- **Self-destruct.** Sirens, a ten-second countdown and a very large bang.
+There's no Mac download at the moment.
 
 ## Controls
 
@@ -78,11 +152,9 @@ The game opens full screen. Press **F11** for a window, and use **Quit** on the 
 
 You only have the weapons your ship carries. Gatlings, close-in guns and repair crews work by themselves.
 
-**First time?** Try *Break a capital ship* to learn the weapons, then start a campaign or survivors.
+## Play with friends
 
-## Play co-op
-
-One of you hosts, and the game runs on that person's computer. **Everyone needs the same version of the game.** Windows and Mac players should be able to play together, but nobody has tried that yet.
+One of you hosts, and the game runs on that person's computer. **Everyone needs the same version of the game.**
 
 **If you were invited**
 
@@ -106,10 +178,8 @@ One of you hosts, and the game runs on that person's computer. **Everyone needs 
 
 ## Good to know
 
-- This is an early version, so expect rough edges and battles that are too easy or too hard.
-- Co-op is brand new and this Mac version has had little testing. If something goes wrong, please tell the friend who sent you here.
-- Campaign progress and your best survivors run are saved on your computer.
-- The download is large, and very large battles need a good graphics card.
+- Capital is an early version, so expect rough edges and battles that are too easy or too hard. If something goes wrong, please tell the friend who sent you here.
+- Your campaign and your best survivors runs are saved on your computer, and carry over when you download a new version.
 
 ## Credits
 
