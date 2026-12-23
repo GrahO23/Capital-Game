@@ -107,7 +107,7 @@ All 130 of them, race by race and all to the same scale. Click the picture to se
 
 ## Download
 
-**[Go to the latest version](https://github.com/GrahO23/Capital-Game/releases/latest)**. Under **Assets**, click the file that starts with **Capital-Windows**. The current one is **Capital-Windows-0.39.zip**. Ignore the two "Source code" files, which GitHub adds by itself.
+**[Go to the latest version](https://github.com/GrahO23/Capital-Game/releases/latest)**. Under **Assets**, click the file that starts with **Capital-Windows**. Ignore the two "Source code" files, which GitHub adds by itself.
 
 1. Right-click the downloaded zip, choose **Extract All**, and open the new folder.
 2. Double-click **Capital**.
