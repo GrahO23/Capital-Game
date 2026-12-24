@@ -46,11 +46,15 @@ Or open the **ship builder** from the main menu, where everything is free and a 
 
 ### Survive the waves
 
-One small ship. Wave after wave of enemies. Haul in the salvage they leave with your tractor beam to level up, choose one of three upgrades each time, and grow from a corvette into a monster. Your ship only has room for so many weapons and systems, so choose what to stack and what to give up. Don't like the cards? You get two re-rolls and a ban every wave, or you can skip. Hunt the golden elites for salvage pods, which hold the rarest upgrades, but be quick, because they burn out. Bosses arrive every fifth wave, and from wave 8 you'll be sent to attack enemy space stations. In too deep? Jump away, and you have about 10 seconds before they come after you. Choose Easy, Normal, Hard or Brutal.
+One small ship. Wave after wave of enemies. Haul in the salvage they leave with your tractor beam to level up, choose one of three upgrades each time, and grow from a corvette into a monster. Your ship only has room for so many weapons and systems, so choose what to stack and what to give up. Don't like the cards? You get two re-rolls every ten waves and up to five bans a run, or you can skip. Hunt the golden elites for salvage pods, which hold the rarest upgrades, but be quick, because they burn out. Bosses arrive every fifth wave, and from wave 8 you'll be sent to attack enemy space stations. In too deep? Jump away, and you have about 10 seconds before they come after you. Choose Easy, Normal, Hard or Brutal.
 
 Want it faster, slower or completely over the top? Sliders set the XP you gain, how much salvage and how many golden pods drop, and how strong the upgrades are, from a quarter of the usual to three times as much. In co-op, the host sets them for everyone.
 
-Stack a weapon to 6, carry its partner system and grab a pod to turn it into one of **20 super weapons**. Gatlings become the Storm of Iron, lasers the Prism Beam, and nukes, of course, Doomsday. A small icon under each weapon shows the partner it needs.
+Stack a weapon to 6, carry its partner system and grab a pod to turn it into one of **21 super weapons**. Gatlings become the Storm of Iron, lasers the Prism Beam, and nukes, of course, Doomsday. A small icon under each weapon shows the partner it needs.
+
+Some upgrades have a catch. Orange **trade-off** cards give more than usual and take something away, like a third more damage for a quarter less hull. Purple **cursed** cards are for the brave: an unstable reactor doubles your damage, but your ship explodes when half its hull is gone.
+
+![A salvage pod offers a cursed card](images/cursed-card.jpg)
 
 ![A salvage pod offers a super weapon](images/super-weapon-card.jpg)
 
@@ -89,14 +93,15 @@ Two to four of you can play the campaign, survivors or skirmish online, together
 ## Features
 
 - **134 ships, bosses and stations** from ten races, and you can fly every one of them in skirmish and test mode.
-- **Twenty kinds of weapon.** Gatlings, lasers, ion beams, missiles, torpedoes, mass drivers and nukes, plus twelve special weapons: spear a ship on a harpoon and swing it into its friends, open a black hole, turn an enemy's guns on its own fleet, or fire a beam that goes through everything in line.
+- **Twenty-one kinds of weapon.** Gatlings, lasers, ion beams, missiles, torpedoes, mass drivers and nukes, plus thirteen special weapons: throw a burning sun, spear a ship on a harpoon and swing it into its friends, open a black hole, turn an enemy's guns on its own fleet, or fire a beam that goes through everything in line.
 - **Three alien races to win** in survivors, each with its own ships, weapons and tricks, and a hangar to choose them in.
-- **Twenty super weapons** to discover in survivors, one for every weapon that takes a slot.
+- **Twenty-one super weapons** to discover in survivors, one for every weapon that takes a slot.
 - **Fifteen ship systems,** including a cloak, a blink drive, boarding pods that try to capture crippled enemies, and a phoenix core that brings you back from the dead.
 - **Nine alien races,** each with its own ships and its own way of fighting.
 - **Eight space stations,** from a shipyard building a giant while you fight to a siege gun with one enormous cannon.
 - **The ANDY,** a tractor beam mine that drags enemy ships into a heap and draws their fire.
 - **Hyperspace:** jump across the battlefield, or ram straight through the enemy as a glorious last resort.
+- **Go dark:** switch off the engines, lights and shields and drift. It's no use at all, and it looks great.
 - **Self-destruct:** sirens, a ten-second countdown, and a very large bang.
 - **A ship's computer** that calls out the big moments, in your choice of three voices.
 - **Eight star systems** to fight in, with lava worlds, ringed giants, nebulas and a black hole.
@@ -105,17 +110,22 @@ Two to four of you can play the campaign, survivors or skirmish online, together
 - **Ship graveyards:** hide behind dead warships, set off the ones whose reactors still flicker, or raid a broken titan for its salvage pod.
 - **Ships that show the damage:** hulls burn and trail smoke, and shields crack, spark and shatter.
 - **Fifteen synth battle tracks,** with special ones for capital ships and bosses.
+- **Hardcore co-op survivors:** lose your ship and you lose every upgrade with it.
 - **Recap and leaderboard** after every game, with titles for the best and the worst flying.
 - **Test mode:** bring in anything, fly anything, and see what happens.
 - **Graphics settings** for slower and faster PCs, and you can change any key.
 
-![Twelve special weapons](images/special-weapons.jpg)
+![Twelve of the special weapons](images/special-weapons.jpg)
+
+![A burning sun goes off](images/burning-sun.jpg)
 
 ![A dreadnought hides behind a giant asteroid](images/asteroids.jpg)
 
 ![Thick, charged and fuel gas, and the map that warns you about them](images/nebula-gas.jpg)
 
 ![A titan torn in two, with a salvage pod in the gap](images/broken-titan.jpg)
+
+![A battleship before and after going dark](images/go-dark.jpg)
 
 ![A nuclear missile hits home](images/nuclear-missile.jpg)
 
@@ -169,7 +179,7 @@ The game opens full screen. Press **F11** for a window, and use **Quit** on the 
 |---|---|
 | **System** | Windows 10 or 11, 64-bit |
 | **Graphics** | A card that supports DirectX 12. The biggest battles need a good one |
-| **Storage** | About 1.2 GB free while you unpack it. The download is about 522 MB |
+| **Storage** | About 1.2 GB free while you unpack it. The download is about 523 MB |
 | **Controls** | Keyboard and mouse |
 | **Co-op** | An internet connection, and the same version of the game for everyone |
 
@@ -189,7 +199,7 @@ There's no Mac download at the moment.
 | E | Third weapon |
 | F | Fourth weapon |
 | Space | Fifth weapon |
-| Q | Weapons wheel: pick any other weapon or system, or start hyperspace, a ram or self-destruct |
+| Q | Weapons wheel: pick any other weapon or system, go dark, or start hyperspace, a ram or self-destruct |
 | X / B / V | Blink drive / boarding pods / cloak |
 | K / O | Decoy / overcharge |
 | H | Hyperspace: click where to go. H again cancels |
@@ -227,7 +237,7 @@ One of you hosts, and the game runs on that person's computer. **Everyone needs 
 
 **The campaign together.** You share one map and vote on where to jump. You each have your own ship, credits and shipyard. If your ship is lost but the others get through, you get it back damaged. The campaign ends if you're all lost in the same battle. It's saved on the host's computer, so the same person should host next time.
 
-**Survivors together.** You each have your own ship and upgrades, and pick your race in the hangar from the lobby. Salvage counts for the whole party, whoever picks it up. Every level and every pod gives each of you a choice of three, with 20 seconds to pick. Lost ships come back when the wave is beaten, and the run ends if everyone is lost at once.
+**Survivors together.** You each have your own ship and upgrades, and pick your race in the hangar from the lobby. Salvage counts for the whole party, whoever picks it up. Every level and every pod gives each of you a choice of three, with 20 seconds to pick. If you lose your ship, you fly a small fighter until the wave is beaten, then get your ship back. The run ends if every ship is lost at once. With **hardcore** switched on in the lobby, a lost ship takes all its upgrades with it and you start again.
 
 **Friendly fire.** The host can turn it on in the lobby. Weapons you aim yourself can then hit your own side. Explosions, rams and nuclear blasts hurt everyone either way.
 
