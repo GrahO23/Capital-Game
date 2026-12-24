@@ -48,6 +48,8 @@ Or open the **ship builder** from the main menu, where everything is free and a 
 
 One small ship. Wave after wave of enemies. Haul in the salvage they leave with your tractor beam to level up, choose one of three upgrades each time, and grow from a corvette into a monster. Your ship only has room for so many weapons and systems, so choose what to stack and what to give up. Don't like the cards? You get two re-rolls and a ban every wave, or you can skip. Hunt the golden elites for salvage pods, which hold the rarest upgrades, but be quick, because they burn out. Bosses arrive every fifth wave, and from wave 8 you'll be sent to attack enemy space stations. In too deep? Jump away, and you have about 10 seconds before they come after you. Choose Easy, Normal, Hard or Brutal.
 
+Want it faster, slower or completely over the top? Sliders set the XP you gain, how much salvage and how many golden pods drop, and how strong the upgrades are, from a quarter of the usual to three times as much. In co-op, the host sets them for everyone.
+
 Stack a weapon to 6, carry its partner system and grab a pod to turn it into one of **20 super weapons**. Gatlings become the Storm of Iron, lasers the Prism Beam, and nukes, of course, Doomsday. A small icon under each weapon shows the partner it needs.
 
 ![A salvage pod offers a super weapon](images/super-weapon-card.jpg)
