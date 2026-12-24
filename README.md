@@ -14,6 +14,8 @@ Start in a tiny corvette. Finish at the helm of a titan. Go alone, team up with 
 
 `Space combat` `Ship building` `Destruction` `Roguelike campaign` `Wave survival` `Online co-op` `PvP` `Singleplayer`
 
+![The title screen](images/title-screen.jpg)
+
 ---
 
 ## About the game
@@ -26,7 +28,7 @@ Ships here are more than a health bar. Every engine, gun, shield and sensor on e
 
 ### Fight your way across five sectors
 
-Plot a course across the star map with an enemy fleet closing in behind you. Every jump is a choice: pick a fight, raid a station, answer a distress call or limp to a shipyard. Damage stays with you, and at the end of each sector a command ship is waiting.
+Plot a course across the star map with an enemy fleet closing in behind you. Every jump is a choice: pick a fight, raid a station, answer a distress call or limp to a shipyard. Some battles are fought among asteroids, dead ships or nebula gas, and the map warns you which. Damage stays with you, and at the end of each sector a command ship is waiting.
 
 Lose your ship and the campaign is over, but your designs and unlocked ships carry on to the next one. Win, and a harder campaign opens with a better ship to start in. There are five levels to beat.
 
@@ -36,11 +38,15 @@ Lose your ship and the campaign is over, but your designs and unlocked ships car
 
 Buy a ready-made warship, rip it apart and rebuild it, or design your own from the keel up. Parts sell for exactly what they cost, so go ahead and try something ridiculous.
 
+Or open the **ship builder** from the main menu, where everything is free and a ship can have up to 2,500 cells. Export a design, paste it to a friend, and see whose survives.
+
 ![A titan in the shipyard](images/shipyard.jpg)
+
+![The ship builder](images/ship-builder.jpg)
 
 ### Survive the waves
 
-One small ship. Wave after wave of enemies. Haul in the salvage they leave with your tractor beam to level up, choose one of three upgrades each time, and grow from a corvette into a monster. Your ship only has room for so many weapons and systems, so choose what to stack and what to give up. Don't like the cards? You get two re-rolls and a ban every wave, or you can skip. Hunt the golden elites for salvage pods, which hold the rarest upgrades, but be quick, because they burn out. Bosses arrive every fifth wave, and from wave 8 you'll be sent to attack enemy space stations. Choose Easy, Normal, Hard or Brutal.
+One small ship. Wave after wave of enemies. Haul in the salvage they leave with your tractor beam to level up, choose one of three upgrades each time, and grow from a corvette into a monster. Your ship only has room for so many weapons and systems, so choose what to stack and what to give up. Don't like the cards? You get two re-rolls and a ban every wave, or you can skip. Hunt the golden elites for salvage pods, which hold the rarest upgrades, but be quick, because they burn out. Bosses arrive every fifth wave, and from wave 8 you'll be sent to attack enemy space stations. In too deep? Jump away, and you have about 10 seconds before they come after you. Choose Easy, Normal, Hard or Brutal.
 
 Stack a weapon to 6, carry its partner system and grab a pod to turn it into one of **20 super weapons**. Gatlings become the Storm of Iron, lasers the Prism Beam, and nukes, of course, Doomsday. A small icon under each weapon shows the partner it needs.
 
@@ -54,6 +60,10 @@ Stack a weapon to 6, carry its partner system and grab a pod to turn it into one
 
 Set up any battle you like, on up to four sides, with friends, computer ships or both. Fly any ship, boss or station in the game, or build your own with no budget. Sides don't have to be fair. Play to the last side standing, or first to a number of kills.
 
+For a real sense of scale, take one of four small craft: the **Gnat** interceptor, the **Glaive** strike fighter, the **Mallet** bomber or the **Skiff** shuttle. A titan is 40 times as long as you.
+
+![A Gnat closes in beside a titan](images/gnat-and-titan.jpg)
+
 ![The siege gun fires](images/siege-gun.jpg)
 
 ### Bring your friends
@@ -64,7 +74,7 @@ Two to four of you can play the campaign, survivors or skirmish online, together
 
 ## Features
 
-- **130 ships, bosses and stations** from ten races, and you can fly every one of them in skirmish and test mode.
+- **134 ships, bosses and stations** from ten races, and you can fly every one of them in skirmish and test mode.
 - **Twenty kinds of weapon.** Gatlings, lasers, ion beams, missiles, torpedoes, mass drivers and nukes, plus twelve special weapons: spear a ship on a harpoon and swing it into its friends, open a black hole, turn an enemy's guns on its own fleet, or fire a beam that goes through everything in line.
 - **Twenty super weapons** to discover in survivors, one for every weapon that takes a slot.
 - **Fifteen ship systems,** including a cloak, a blink drive, boarding pods that try to capture crippled enemies, and a phoenix core that brings you back from the dead.
@@ -73,8 +83,11 @@ Two to four of you can play the campaign, survivors or skirmish online, together
 - **The ANDY,** a tractor beam mine that drags enemy ships into a heap and draws their fire.
 - **Hyperspace:** jump across the battlefield, or ram straight through the enemy as a glorious last resort.
 - **Self-destruct:** sirens, a ten-second countdown, and a very large bang.
+- **A ship's computer** that calls out the big moments, in your choice of three voices.
 - **Eight star systems** to fight in, with lava worlds, ringed giants, nebulas and a black hole.
 - **Asteroids** to hide behind, shatter, or harpoon and throw at somebody. Just don't boost into one.
+- **Nebulas:** thick gas hides your ship, charged gas throws lightning between ships, and fuel gas goes up in flames.
+- **Ship graveyards:** hide behind dead warships, set off the ones whose reactors still flicker, or raid a broken titan for its salvage pod.
 - **Ships that show the damage:** hulls burn and trail smoke, and shields crack, spark and shatter.
 - **Fifteen synth battle tracks,** with special ones for capital ships and bosses.
 - **Recap and leaderboard** after every game, with titles for the best and the worst flying.
@@ -84,6 +97,10 @@ Two to four of you can play the campaign, survivors or skirmish online, together
 ![Twelve special weapons](images/special-weapons.jpg)
 
 ![A dreadnought hides behind a giant asteroid](images/asteroids.jpg)
+
+![Thick, charged and fuel gas, and the map that warns you about them](images/nebula-gas.jpg)
+
+![A titan torn in two, with a salvage pod in the gap](images/broken-titan.jpg)
 
 ![A nuclear missile hits home](images/nuclear-missile.jpg)
 
@@ -111,7 +128,7 @@ Two to four of you can play the campaign, survivors or skirmish online, together
 
 ## Every ship, boss and station
 
-All 130 of them, race by race and all to the same scale. Click the picture to see it full size.
+All 134 of them, race by race and all to the same scale. Click the picture to see it full size.
 
 [![Every ship, boss and station in Capital, by race and to the same scale](images/every-ship-small.jpg)](images/every-ship.jpg)
 
@@ -137,7 +154,7 @@ The game opens full screen. Press **F11** for a window, and use **Quit** on the 
 |---|---|
 | **System** | Windows 10 or 11, 64-bit |
 | **Graphics** | A card that supports DirectX 12. The biggest battles need a good one |
-| **Storage** | About 1.2 GB free while you unpack it. The download is about 516 MB |
+| **Storage** | About 1.2 GB free while you unpack it. The download is about 522 MB |
 | **Controls** | Keyboard and mouse |
 | **Co-op** | An internet connection, and the same version of the game for everyone |
 
@@ -171,7 +188,7 @@ There's no Mac download at the moment.
 
 The list at the bottom left of the screen shows which key fires what on your ship. X, B, V, K and O only work if your ship has that system. Gatlings, close-in guns and repair crews work by themselves.
 
-Want different keys? Change any of them in **Settings**, on the main menu or the pause menu. Full screen, graphics quality, sound and music volume are there too. If the game runs slowly, try a lower graphics quality or resolution there first.
+Want different keys? Change any of them in **Settings**, on the main menu or the pause menu. Full screen, graphics quality, the ship's computer, sound and music volume are there too. If the game runs slowly, try a lower graphics quality or resolution there first.
 
 ## Play with friends
 
@@ -208,6 +225,7 @@ One of you hosts, and the game runs on that person's computer. **Everyone needs 
 
 - **Laser sound:** "[PhasingBeam02.wav](https://freesound.org/s/183872/)" by M-RED, licensed under [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/). Changed for this game: converted to another format, with its volume and pitch varied.
 - **Siren sound:** "[Permission to panic?](https://freesound.org/s/263621/)" by deleted_user_2906614, licensed under [Creative Commons Attribution 3.0](https://creativecommons.org/licenses/by/3.0/). Changed for this game: cut to a loop of four whoops, converted to mono and another format, with its volume and pitch varied.
+- **Ship's computer:** voices made with [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) by hexgrad, used under the Apache 2.0 licence.
 - **Battle music:** original, made for this game.
 - **Title music:** played with the FluidR3 sound font by Frank Wen, used under the MIT licence.
 - **Engine:** made with [Godot Engine](https://godotengine.org/license), used under the MIT licence.
