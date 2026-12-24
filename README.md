@@ -97,6 +97,7 @@ Two to four of you can play the campaign, survivors or skirmish online, together
 - **Three alien races to win** in survivors, each with its own ships, weapons and tricks, and a hangar to choose them in.
 - **Twenty-one super weapons** to discover in survivors, one for every weapon that takes a slot.
 - **Fifteen ship systems,** including a cloak, a blink drive, boarding pods that try to capture crippled enemies, and a phoenix core that brings you back from the dead.
+- **Enemies with your weapons:** in survivors and the campaign, capital ships bring special weapons and later nukes, and some golden elites have a super weapon.
 - **Nine alien races,** each with its own ships and its own way of fighting.
 - **Eight space stations,** from a shipyard building a giant while you fight to a siege gun with one enormous cannon.
 - **The ANDY,** a tractor beam mine that drags enemy ships into a heap and draws their fire.
