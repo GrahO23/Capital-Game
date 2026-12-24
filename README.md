@@ -40,7 +40,13 @@ Buy a ready-made warship, rip it apart and rebuild it, or design your own from t
 
 ### Survive the waves
 
-One small ship. Wave after wave of enemies. Crack open glowing crates, choose one of three upgrades, and grow from a corvette into a monster. Your ship only has room for so many weapons and systems, so choose what to stack and what to give up. Don't like the cards? You get two re-rolls and a ban every wave. Bosses arrive every fifth wave, and from wave 8 you'll be sent to attack enemy space stations. Choose Easy, Normal, Hard or Brutal.
+One small ship. Wave after wave of enemies. Haul in the salvage they leave with your tractor beam to level up, choose one of three upgrades each time, and grow from a corvette into a monster. Your ship only has room for so many weapons and systems, so choose what to stack and what to give up. Don't like the cards? You get two re-rolls and a ban every wave, or you can skip. Hunt the golden elites for salvage pods, which hold the rarest upgrades, but be quick, because they burn out. Bosses arrive every fifth wave, and from wave 8 you'll be sent to attack enemy space stations. Choose Easy, Normal, Hard or Brutal.
+
+Stack a weapon to 6, carry its partner system and grab a pod to turn it into one of **20 super weapons**. Gatlings become the Storm of Iron, lasers the Prism Beam, and nukes, of course, Doomsday.
+
+![A salvage pod offers a super weapon](images/super-weapon-card.jpg)
+
+![Twelve of the super weapons](images/super-weapons.jpg)
 
 ![Attacking an enemy citadel in survivors](images/citadel.jpg)
 
@@ -60,6 +66,7 @@ Two to four of you can play the campaign, survivors or skirmish online, together
 
 - **130 ships, bosses and stations** from ten races, and you can fly every one of them in skirmish and test mode.
 - **Twenty kinds of weapon.** Gatlings, lasers, ion beams, missiles, torpedoes, mass drivers and nukes, plus twelve special weapons: spear a ship on a harpoon and swing it into its friends, open a black hole, turn an enemy's guns on its own fleet, or fire a beam that goes through everything in line.
+- **Twenty super weapons** to discover in survivors, one for every weapon that takes a slot.
 - **Fifteen ship systems,** including a cloak, a blink drive, boarding pods that try to capture crippled enemies, and a phoenix core that brings you back from the dead.
 - **Nine alien races,** each with its own ships and its own way of fighting.
 - **Eight space stations,** from a shipyard building a giant while you fight to a siege gun with one enormous cannon.
@@ -67,12 +74,16 @@ Two to four of you can play the campaign, survivors or skirmish online, together
 - **Hyperspace:** jump across the battlefield, or ram straight through the enemy as a glorious last resort.
 - **Self-destruct:** sirens, a ten-second countdown, and a very large bang.
 - **Eight star systems** to fight in, with lava worlds, ringed giants, nebulas and a black hole.
+- **Asteroids** to hide behind, shatter, or harpoon and throw at somebody. Just don't boost into one.
+- **Ships that show the damage:** hulls burn and trail smoke, and shields crack, spark and shatter.
 - **Fifteen synth battle tracks,** with special ones for capital ships and bosses.
 - **Recap and leaderboard** after every game, with titles for the best and the worst flying.
 - **Test mode:** bring in anything, fly anything, and see what happens.
-- **Change any key** to suit you.
+- **Graphics settings** for slower and faster PCs, and you can change any key.
 
 ![Twelve special weapons](images/special-weapons.jpg)
+
+![A dreadnought hides behind a giant asteroid](images/asteroids.jpg)
 
 ![A nuclear missile hits home](images/nuclear-missile.jpg)
 
@@ -126,7 +137,7 @@ The game opens full screen. Press **F11** for a window, and use **Quit** on the 
 |---|---|
 | **System** | Windows 10 or 11, 64-bit |
 | **Graphics** | A card that supports DirectX 12. The biggest battles need a good one |
-| **Storage** | About 1.1 GB free while you unpack it. The download is about 503 MB |
+| **Storage** | About 1.2 GB free while you unpack it. The download is about 516 MB |
 | **Controls** | Keyboard and mouse |
 | **Co-op** | An internet connection, and the same version of the game for everyone |
 
@@ -160,7 +171,7 @@ There's no Mac download at the moment.
 
 The list at the bottom left of the screen shows which key fires what on your ship. X, B, V, K and O only work if your ship has that system. Gatlings, close-in guns and repair crews work by themselves.
 
-Want different keys? Change any of them in **Settings**, on the main menu or the pause menu. Full screen, sound and music volume are there too.
+Want different keys? Change any of them in **Settings**, on the main menu or the pause menu. Full screen, graphics quality, sound and music volume are there too. If the game runs slowly, try a lower graphics quality or resolution there first.
 
 ## Play with friends
 
@@ -184,7 +195,7 @@ One of you hosts, and the game runs on that person's computer. **Everyone needs 
 
 **The campaign together.** You share one map and vote on where to jump. You each have your own ship, credits and shipyard. If your ship is lost but the others get through, you get it back damaged. The campaign ends if you're all lost in the same battle. It's saved on the host's computer, so the same person should host next time.
 
-**Survivors together.** You each have your own ship and upgrades. Any crate gives everyone a choice of three, with 20 seconds to pick. Lost ships come back when the wave is beaten, and the run ends if everyone is lost at once.
+**Survivors together.** You each have your own ship and upgrades. Salvage counts for the whole party, whoever picks it up. Every level and every pod gives each of you a choice of three, with 20 seconds to pick. Lost ships come back when the wave is beaten, and the run ends if everyone is lost at once.
 
 **Friendly fire.** The host can turn it on in the lobby. Weapons you aim yourself can then hit your own side. Explosions, rams and nuclear blasts hurt everyone either way.
 
