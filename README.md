@@ -56,6 +56,18 @@ Stack a weapon to 6, carry its partner system and grab a pod to turn it into one
 
 ![Attacking an enemy citadel in survivors](images/citadel.jpg)
 
+### Win the aliens over
+
+Everyone starts out human, but what you win in survivors is yours for good. Beat wave 10 for a bigger starting ship and wave 20 for a new starting weapon. Then, before wave 30, choose which race to face. Destroy their flagship and they join you, from their smallest ship to their giants.
+
+- **The Vask** board crippled ships, swing enemies about on harpoons and patch themselves up with wreckage.
+- **The Hollow** raise the ships they destroy to fight for them, and fly on without a bridge or a reactor. They never have shields.
+- **The Myrr** slip through battles under a cloak at more than twice the speed, then strike. Just don't let anything hit you back.
+
+For each race after your first, beat wave 30 in an alien ship or on a harder level. In co-op, everyone in the game gets the reward.
+
+![The hangar, where you choose your race, ship and weapon](images/hangar.jpg)
+
 ### Settle it in a skirmish
 
 Set up any battle you like, on up to four sides, with friends, computer ships or both. Fly any ship, boss or station in the game, or build your own with no budget. Sides don't have to be fair. Play to the last side standing, or first to a number of kills.
@@ -76,6 +88,7 @@ Two to four of you can play the campaign, survivors or skirmish online, together
 
 - **134 ships, bosses and stations** from ten races, and you can fly every one of them in skirmish and test mode.
 - **Twenty kinds of weapon.** Gatlings, lasers, ion beams, missiles, torpedoes, mass drivers and nukes, plus twelve special weapons: spear a ship on a harpoon and swing it into its friends, open a black hole, turn an enemy's guns on its own fleet, or fire a beam that goes through everything in line.
+- **Three alien races to win** in survivors, each with its own ships, weapons and tricks, and a hangar to choose them in.
 - **Twenty super weapons** to discover in survivors, one for every weapon that takes a slot.
 - **Fifteen ship systems,** including a cloak, a blink drive, boarding pods that try to capture crippled enemies, and a phoenix core that brings you back from the dead.
 - **Nine alien races,** each with its own ships and its own way of fighting.
@@ -212,14 +225,14 @@ One of you hosts, and the game runs on that person's computer. **Everyone needs 
 
 **The campaign together.** You share one map and vote on where to jump. You each have your own ship, credits and shipyard. If your ship is lost but the others get through, you get it back damaged. The campaign ends if you're all lost in the same battle. It's saved on the host's computer, so the same person should host next time.
 
-**Survivors together.** You each have your own ship and upgrades. Salvage counts for the whole party, whoever picks it up. Every level and every pod gives each of you a choice of three, with 20 seconds to pick. Lost ships come back when the wave is beaten, and the run ends if everyone is lost at once.
+**Survivors together.** You each have your own ship and upgrades, and pick your race in the hangar from the lobby. Salvage counts for the whole party, whoever picks it up. Every level and every pod gives each of you a choice of three, with 20 seconds to pick. Lost ships come back when the wave is beaten, and the run ends if everyone is lost at once.
 
 **Friendly fire.** The host can turn it on in the lobby. Weapons you aim yourself can then hit your own side. Explosions, rams and nuclear blasts hurt everyone either way.
 
 ## Good to know
 
 - Capital is an early version, so expect rough edges and battles that are too easy or too hard. If something goes wrong, please tell the friend who sent you here.
-- Your campaign and your best survivors runs are saved on your computer, and carry over when you download a new version.
+- Your campaign, your best survivors runs and the races you've won are saved on your computer, and carry over when you download a new version.
 
 ## Credits
 
