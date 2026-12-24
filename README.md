@@ -42,7 +42,7 @@ Buy a ready-made warship, rip it apart and rebuild it, or design your own from t
 
 One small ship. Wave after wave of enemies. Haul in the salvage they leave with your tractor beam to level up, choose one of three upgrades each time, and grow from a corvette into a monster. Your ship only has room for so many weapons and systems, so choose what to stack and what to give up. Don't like the cards? You get two re-rolls and a ban every wave, or you can skip. Hunt the golden elites for salvage pods, which hold the rarest upgrades, but be quick, because they burn out. Bosses arrive every fifth wave, and from wave 8 you'll be sent to attack enemy space stations. Choose Easy, Normal, Hard or Brutal.
 
-Stack a weapon to 6, carry its partner system and grab a pod to turn it into one of **20 super weapons**. Gatlings become the Storm of Iron, lasers the Prism Beam, and nukes, of course, Doomsday.
+Stack a weapon to 6, carry its partner system and grab a pod to turn it into one of **20 super weapons**. Gatlings become the Storm of Iron, lasers the Prism Beam, and nukes, of course, Doomsday. A small icon under each weapon shows the partner it needs.
 
 ![A salvage pod offers a super weapon](images/super-weapon-card.jpg)
 
