@@ -114,7 +114,8 @@ Two to four of you can play the campaign, survivors or skirmish online, together
 - **Hardcore co-op survivors:** lose your ship and you lose every upgrade with it.
 - **Recap and leaderboard** after every game, with titles for the best and the worst flying.
 - **Test mode:** bring in anything, fly anything, and see what happens.
-- **Graphics settings** for slower and faster PCs, and you can change any key.
+- **Xbox and PlayStation controllers,** for flying, fighting and every menu.
+- **Graphics settings** for slower and faster PCs, and you can change any key or button.
 
 ![Twelve of the special weapons](images/special-weapons.jpg)
 
@@ -181,7 +182,7 @@ The game opens full screen. Press **F11** for a window, and use **Quit** on the 
 | **System** | Windows 10 or 11, 64-bit |
 | **Graphics** | A card that supports DirectX 12. The biggest battles need a good one |
 | **Storage** | About 1.2 GB free while you unpack it. The download is about 523 MB |
-| **Controls** | Keyboard and mouse |
+| **Controls** | Keyboard and mouse, or an Xbox or PlayStation controller |
 | **Co-op** | An internet connection, and the same version of the game for everyone |
 
 There's no Mac download at the moment.
@@ -214,7 +215,29 @@ There's no Mac download at the moment.
 
 The list at the bottom left of the screen shows which key fires what on your ship. X, B, V, K and O only work if your ship has that system. Gatlings, close-in guns and repair crews work by themselves.
 
-Want different keys? Change any of them in **Settings**, on the main menu or the pause menu. Full screen, graphics quality, the ship's computer, sound and music volume are there too. If the game runs slowly, try a lower graphics quality or resolution there first.
+### With a controller
+
+Plug in or pair an Xbox or PlayStation controller and press a button. The game switches to it by itself, and back again when you touch the mouse or keyboard. Controller support is new, so please tell us how it feels.
+
+| Xbox | PlayStation | What it does |
+|---|---|---|
+| Left stick | Left stick | Fly where you point. Click it to change the steering |
+| Right stick | Right stick | Aim |
+| RT / LT / RB / X / Y | R2 / L2 / R1 / Square / Triangle | First to fifth weapon |
+| A | Cross | Speed boost |
+| LB | L1 | Weapons wheel: hold it, point with the right stick and let go |
+| B | Circle | Blink drive |
+| D-pad left / right | D-pad left / right | Cloak / boarding pods |
+| Right stick click | R3 | Overcharge |
+| D-pad up / down | D-pad up / down | Zoom |
+| View | Share | Hyperspace |
+| Menu | Options | Pause |
+
+You'll still need a keyboard to type names and invitations.
+
+### Changing the controls
+
+Want different keys or buttons? Change any of them in **Settings**, on the main menu or the pause menu. Full screen, graphics quality, the ship's computer, sound and music volume are there too. If the game runs slowly, try a lower graphics quality or resolution there first. **Speed test** on the title screen shows how well your PC copes with big battles.
 
 ## Play with friends
 
