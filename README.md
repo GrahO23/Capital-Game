@@ -106,7 +106,7 @@ Lose your ship in co-op survivors and you're not out of it. Pick one of five fig
 - **Enemies with your weapons:** in survivors and the campaign, capital ships bring special weapons and later nukes, and some golden elites have a super weapon.
 - **Ten alien races,** each with its own ships and its own way of fighting.
 - **Fifty-five space stations,** each with a trick of its own: a siege gun with one enormous cannon, a caged black hole, a clock that turns back time, a giant saw, and a phoenix that rises again.
-- **An encyclopaedia** with the story of every race, and every ship and station in it.
+- **An encyclopaedia** with the story of every race, every ship and station, and every weapon and upgrade, shown at work in small live battles.
 - **The ANDY,** a tractor beam mine that drags enemy ships into a heap and draws their fire.
 - **Hyperspace:** jump across the battlefield, or ram straight through the enemy as a glorious last resort.
 - **Go dark:** switch off the engines, lights and shields and drift. It's no use at all, and it looks great.
@@ -117,7 +117,7 @@ Lose your ship in co-op survivors and you're not out of it. Pick one of five fig
 - **Nebulas:** thick gas hides your ship, charged gas throws lightning between ships, and fuel gas goes up in flames.
 - **Ship graveyards:** hide behind dead warships, set off the ones whose reactors still flicker, or raid a broken titan for its salvage pod.
 - **Ships that show the damage:** hulls burn and trail smoke, and shields crack, spark and shatter.
-- **Fifteen synth battle tracks,** with special ones for capital ships and bosses.
+- **Twenty-five synth tracks,** from dance to vast and atmospheric, with special ones for capital ships and bosses.
 - **Hardcore co-op survivors:** lose your ship and you lose every upgrade with it.
 - **Recap and leaderboard** after every game, with titles for the best and the worst flying.
 - **Test mode:** bring in anything, fly anything, and see what happens.
@@ -197,7 +197,7 @@ The game opens full screen. Press **F11** for a window, and use **Quit** on the 
 |---|---|
 | **System** | Windows 10 or 11, 64-bit |
 | **Graphics** | A card that supports DirectX 12. The biggest battles need a good one |
-| **Storage** | About 1.6 GB free while you unpack it. The download is about 731 MB |
+| **Storage** | About 1.6 GB free while you unpack it. The download is about 751 MB |
 | **Controls** | Keyboard and mouse, or an Xbox or PlayStation controller |
 | **Co-op** | An internet connection, and the same version of the game for everyone |
 
