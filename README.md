@@ -50,7 +50,7 @@ One small ship. Wave after wave of enemies. Haul in the salvage they leave with 
 
 Want it faster, slower or completely over the top? Sliders set the XP you gain, how much salvage and how many golden pods drop, and how strong the upgrades are, from a quarter of the usual to three times as much. In co-op, the host sets them for everyone.
 
-Stack a weapon to 6, carry its partner system and grab a pod to turn it into one of **21 super weapons**. Gatlings become the Storm of Iron, lasers the Prism Beam, and nukes, of course, Doomsday. A small icon under each weapon shows the partner it needs.
+Stack a weapon to 6, carry its partner system and grab a pod to turn it into one of **23 super weapons**. Gatlings become the Storm of Iron, lasers the Prism Beam, and nukes, of course, Doomsday. A small icon under each weapon shows the partner it needs.
 
 Some upgrades have a catch. Orange **trade-off** cards give more than usual and take something away, like a third more damage for a quarter less hull. Purple **cursed** cards are for the brave: an unstable reactor doubles your damage, but your ship explodes when half its hull is gone.
 
@@ -66,11 +66,13 @@ Some upgrades have a catch. Orange **trade-off** cards give more than usual and 
 
 Everyone starts out human, but what you win in survivors is yours for good. Beat wave 10 for a bigger starting ship and wave 20 for a new starting weapon. Then, before wave 30, choose which race to face. Destroy their flagship and they join you, from their smallest ship to their giants.
 
+There are ten races to win. Here are three of them:
+
 - **The Vask** board crippled ships, swing enemies about on harpoons and patch themselves up with wreckage.
 - **The Hollow** raise the ships they destroy to fight for them, and fly on without a bridge or a reactor. They never have shields.
 - **The Myrr** slip through battles under a cloak at more than twice the speed, then strike. Just don't let anything hit you back.
 
-For each race after your first, beat wave 30 in an alien ship or on a harder level. In co-op, everyone in the game gets the reward.
+The Korrad come last, once you have all the others. For each race after your first, beat wave 30 in an alien ship or on a harder level. In co-op, everyone in the game gets the reward.
 
 ![The hangar, where you choose your race, ship and weapon](images/hangar.jpg)
 
@@ -78,7 +80,7 @@ For each race after your first, beat wave 30 in an alien ship or on a harder lev
 
 Set up any battle you like, on up to four sides, with friends, computer ships or both. Fly any ship, boss or station in the game, or build your own with no budget. Sides don't have to be fair. Play to the last side standing, or first to a number of kills.
 
-For a real sense of scale, take one of four small craft: the **Gnat** interceptor, the **Glaive** strike fighter, the **Mallet** bomber or the **Skiff** shuttle. A titan is 40 times as long as you.
+For a real sense of scale, take a small craft, such as the **Gnat** interceptor, the **Mallet** bomber or the **Skiff** shuttle. A titan is 40 times as long as you.
 
 ![A Gnat closes in beside a titan](images/gnat-and-titan.jpg)
 
@@ -86,20 +88,25 @@ For a real sense of scale, take one of four small craft: the **Gnat** intercepto
 
 ### Bring your friends
 
-Two to four of you can play the campaign, survivors or skirmish online, together or against each other. In the campaign you share a star map and vote on where to jump, each with your own ship and your own credits. Afterwards the recap crowns the best player, and the host's leaderboard remembers it. Feeling brave? Turn on friendly fire.
+Two to five of you can play the campaign, survivors or skirmish online, together or against each other. In the campaign you share a star map and vote on where to jump, each with your own ship and your own credits. Afterwards the recap crowns the best player, and the host's leaderboard remembers it. Friends can even join in the middle of a battle. Feeling brave? Turn on friendly fire.
+
+Lose your ship in co-op survivors and you're not out of it. Pick one of five fighters and keep helping: launch torpedoes, repair your friends, drill into an enemy and blow up inside it, clamp on and drain its power, or pretend to be a giant.
+
+![Choosing a fighter: torpedo, repair, rammer, jammer or decoy](images/choose-your-fighter.jpg)
 
 ---
 
 ## Features
 
-- **134 ships, bosses and stations** from ten races, and you can fly every one of them in skirmish and test mode.
-- **Twenty-one kinds of weapon.** Gatlings, lasers, ion beams, missiles, torpedoes, mass drivers and nukes, plus thirteen special weapons: throw a burning sun, spear a ship on a harpoon and swing it into its friends, open a black hole, turn an enemy's guns on its own fleet, or fire a beam that goes through everything in line.
-- **Three alien races to win** in survivors, each with its own ships, weapons and tricks, and a hangar to choose them in.
-- **Twenty-one super weapons** to discover in survivors, one for every weapon that takes a slot.
+- **197 ships, bosses and stations** from eleven races, and you can fly every one of them in skirmish and test mode.
+- **Twenty-three kinds of weapon.** Gatlings, lasers, ion beams, missiles, torpedoes, mass drivers and nukes, plus fifteen special weapons: throw a burning sun, knock a ship dark with an EMP, drag it about with a tractor beam, spear a ship on a harpoon and swing it into its friends, open a black hole, turn an enemy's guns on its own fleet, or fire a beam that goes through everything in line.
+- **Ten alien races to win** in survivors, each with its own ships, weapons and tricks, and a hangar to choose them in.
+- **Twenty-three super weapons** to discover in survivors, one for every weapon that takes a slot.
 - **Fifteen ship systems,** including a cloak, a blink drive, boarding pods that try to capture crippled enemies, and a phoenix core that brings you back from the dead.
 - **Enemies with your weapons:** in survivors and the campaign, capital ships bring special weapons and later nukes, and some golden elites have a super weapon.
-- **Nine alien races,** each with its own ships and its own way of fighting.
-- **Eight space stations,** from a shipyard building a giant while you fight to a siege gun with one enormous cannon.
+- **Ten alien races,** each with its own ships and its own way of fighting.
+- **Fifty-five space stations,** each with a trick of its own: a siege gun with one enormous cannon, a caged black hole, a clock that turns back time, a giant saw, and a phoenix that rises again.
+- **An encyclopaedia** with the story of every race, and every ship and station in it.
 - **The ANDY,** a tractor beam mine that drags enemy ships into a heap and draws their fire.
 - **Hyperspace:** jump across the battlefield, or ram straight through the enemy as a glorious last resort.
 - **Go dark:** switch off the engines, lights and shields and drift. It's no use at all, and it looks great.
@@ -120,6 +127,8 @@ Two to four of you can play the campaign, survivors or skirmish online, together
 ![Twelve of the special weapons](images/special-weapons.jpg)
 
 ![A burning sun goes off](images/burning-sun.jpg)
+
+![The EMP cannon and its super weapon, Blackout](images/emp.jpg)
 
 ![A dreadnought hides behind a giant asteroid](images/asteroids.jpg)
 
@@ -148,14 +157,21 @@ Two to four of you can play the campaign, survivors or skirmish online, together
 | **Vask** | Pirates in ships welded from wrecks, who harpoon you and climb aboard |
 | **Cindari** | Burning ships that get faster and angrier as you hurt them, then die in a huge explosion |
 | **Myrr** | Ghosts that cloak, slip in behind you and strike |
+| **Visceri** | Warships of living meat and bone. They bleed when you hit them, and the blood burns whatever flies through it |
 
 ![Five of the enemy races](images/new-races.jpg)
+
+![The Visceri, who bleed](images/visceri.jpg)
+
+![The encyclopaedia](images/encyclopaedia.jpg)
+
+![Ten wild space stations](images/wild-stations.jpg)
 
 ---
 
 ## Every ship, boss and station
 
-All 134 of them, race by race and all to the same scale. Click the picture to see it full size.
+All 197 of them, race by race and all to the same scale. Click the picture to see it full size.
 
 [![Every ship, boss and station in Capital, by race and to the same scale](images/every-ship-small.jpg)](images/every-ship.jpg)
 
@@ -181,7 +197,7 @@ The game opens full screen. Press **F11** for a window, and use **Quit** on the 
 |---|---|
 | **System** | Windows 10 or 11, 64-bit |
 | **Graphics** | A card that supports DirectX 12. The biggest battles need a good one |
-| **Storage** | About 1.2 GB free while you unpack it. The download is about 523 MB |
+| **Storage** | About 1.6 GB free while you unpack it. The download is about 731 MB |
 | **Controls** | Keyboard and mouse, or an Xbox or PlayStation controller |
 | **Co-op** | An internet connection, and the same version of the game for everyone |
 
@@ -237,7 +253,7 @@ You'll still need a keyboard to type names and invitations.
 
 ### Changing the controls
 
-Want different keys or buttons? Change any of them in **Settings**, on the main menu or the pause menu. Full screen, graphics quality, the ship's computer, sound and music volume are there too. If the game runs slowly, try a lower graphics quality or resolution there first. **Speed test** on the title screen shows how well your PC copes with big battles.
+Want different keys or buttons? Change any of them in **Settings**, on the main menu or the pause menu. Full screen, graphics quality, the ship's computer, sound and music volume are there too. If the game runs slowly, try a lower graphics quality or resolution there first. **Speed test**, on the Credits screen, shows how well your PC copes with big battles.
 
 ## Play with friends
 
@@ -261,7 +277,9 @@ One of you hosts, and the game runs on that person's computer. **Everyone needs 
 
 **The campaign together.** You share one map and vote on where to jump. You each have your own ship, credits and shipyard. If your ship is lost but the others get through, you get it back damaged. The campaign ends if you're all lost in the same battle. It's saved on the host's computer, so the same person should host next time.
 
-**Survivors together.** You each have your own ship and upgrades, and pick your race in the hangar from the lobby. Salvage counts for the whole party, whoever picks it up. Every level and every pod gives each of you a choice of three, with 20 seconds to pick. If you lose your ship, you fly a small fighter until the wave is beaten, then get your ship back. The run ends if every ship is lost at once. With **hardcore** switched on in the lobby, a lost ship takes all its upgrades with it and you start again.
+**Survivors together.** You each have your own ship and upgrades, and pick your race in the hangar from the lobby. Salvage counts for the whole party, whoever picks it up. Every level and every pod gives each of you a choice of three, with 20 seconds to pick. If you lose your ship, you choose one of five fighters and fly it until the wave is beaten, then get your ship back. The run ends if every ship is lost at once. With **hardcore** switched on in the lobby, a lost ship takes all its upgrades with it and you start again.
+
+**Joining late.** Friends can join while a game is going on. Everyone in it can copy the invitation from **Lobby code** in the Esc menu.
 
 **Friendly fire.** The host can turn it on in the lobby. Weapons you aim yourself can then hit your own side. Explosions, rams and nuclear blasts hurt everyone either way.
 
