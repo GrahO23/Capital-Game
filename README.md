@@ -75,7 +75,7 @@ Wave 30 belongs to a monster about three times the size of a titan, and every ra
 Every run earns credits, even one that ends badly, and what you buy with them is yours for good.
 
 - **Races:** everyone starts out human. Ten alien races are for sale, each with its own way to fight. The Vask board crippled ships and swing enemies about on harpoons, the Hollow raise the ships they destroy, and the Myrr slip through battles under a cloak.
-- **Ships:** start your next run in something bigger. It comes with better weapons, but the run begins in a later wave.
+- **Ships:** start your next run in something bigger. It comes with better weapons, and flattens the early waves.
 - **Capital ships:** three for each race, each with a trick no other ship has.
 - **Perks and upgrades:** take three fighters along, get a fourth card in every choice, or come back once from the dead. You can refund your upgrades in full whenever you like.
 
@@ -109,7 +109,7 @@ For a real sense of scale, take a small craft, such as the **Gnat** interceptor,
 
 ### Bring your friends
 
-Two to five of you can play the campaign, survivors or skirmish online, together or against each other. In the campaign you share a star map and vote on where to jump, each with your own ship and your own credits. Afterwards the recap crowns the best player, and the host's leaderboard remembers it. Friends can even join in the middle of a battle. Feeling brave? Turn on friendly fire.
+Two to five of you can play the campaign, survivors or skirmish online, together or against each other. In the campaign you share a star map and vote on where to jump, each with your own ship and your own credits. Afterwards the recap crowns the best player, and the host's leaderboard remembers it. Friends can even join in the middle of a battle, or straight from your **Discord** status. Feeling brave? Turn on friendly fire.
 
 Lose your ship in co-op survivors and you're not out of it. Pick one of five fighters and keep helping: launch torpedoes, repair your friends, drill into an enemy and blow up inside it, clamp on and drain its power, or pretend to be a giant.
 
@@ -143,6 +143,7 @@ Lose your ship in co-op survivors and you're not out of it. Pick one of five fig
 - **Ships that show the damage:** hulls burn and trail smoke, and shields crack, spark and shatter.
 - **Twenty-five synth tracks,** from dance to vast and atmospheric, with special ones for capital ships and bosses.
 - **Hardcore co-op survivors:** lose your ship and you lose every upgrade with it.
+- **Discord status** that shows what you're flying, with a Join button for your friends.
 - **Recap and leaderboard** after every game, with titles for the best and the worst flying.
 - **Test mode:** bring in anything, fly anything, and see what happens.
 - **Xbox and PlayStation controllers,** for flying, fighting and every menu.
@@ -303,6 +304,8 @@ One of you hosts, and the game runs on that person's computer. **Everyone needs 
 1. Choose **Multiplayer** and type your name.
 2. Paste the invitation your friend sent you and press **Join**.
 3. Wait for the host to start. In a skirmish, pick your ship and your side first.
+
+**From Discord.** With the Discord app running, friends can press **Join** on your status once you've opened your game to the internet, instead of pasting an invitation. They need to have opened the game once before. Whoever joins learns your internet address, just as they would from an invitation. You can change what your status shows, or turn it off, under **Discord status** in Settings. This is new, so tell us how it goes.
 
 **If you are hosting**
 
