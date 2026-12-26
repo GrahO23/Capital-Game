@@ -79,7 +79,7 @@ Every run earns credits, even one that ends badly, and what you buy with them is
 - **Capital ships:** three for each race, each with a trick no other ship has.
 - **Perks and upgrades:** take three fighters along, get a fourth card in every choice, or come back once from the dead. You can refund your upgrades in full whenever you like.
 
-Getting too good? Add up to six **challenge levels**, each with a rule against you and 20% more pay. In co-op, everyone gets paid.
+Getting too good? Add up to six **challenge levels**, each with a rule against you and 20% more pay. In co-op, everyone gets paid, and with two or more of you, friendly fire pays 20% extra and hardcore 40%.
 
 ![The hangar, where you spend your credits](images/hangar.jpg)
 
@@ -292,7 +292,7 @@ One of you hosts, and the game runs on that person's computer. **Everyone needs 
 
 **The campaign together.** You share one map and vote on where to jump. You each have your own ship, credits and shipyard. If your ship is lost but the others get through, you get it back damaged. The campaign ends if you're all lost in the same battle. It's saved on the host's computer, so the same person should host next time.
 
-**Survivors together.** You each have your own ship and upgrades, and choose your race, ship and perks in the hangar from the lobby. Everyone earns credits. Salvage counts for the whole party, whoever picks it up. Every level and every pod gives each of you a choice of three, with 20 seconds to pick. If you lose your ship, you choose one of five fighters and fly it until the wave is beaten, then get your ship back. The run ends if every ship is lost at once. With **hardcore** switched on in the lobby, a lost ship takes all its upgrades with it and you start again.
+**Survivors together.** You each have your own ship and upgrades, and choose your race, ship and perks in the hangar from the lobby. The host sets the difficulty and the rules, and everyone can see them and what they pay. Everyone earns credits. Salvage counts for the whole party, whoever picks it up. Every level and every pod gives each of you a choice of three, with 20 seconds to pick. If you lose your ship, you choose one of five fighters and fly it until the wave is beaten, then get your ship back. The run ends if every ship is lost at once. With **hardcore** switched on in the lobby, a lost ship takes all its upgrades with it and you start again.
 
 **Joining late.** Friends can join while a game is going on. Everyone in it can copy the invitation from **Lobby code** in the Esc menu.
 
