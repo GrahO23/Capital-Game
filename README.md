@@ -12,7 +12,7 @@ Start in a tiny corvette. Finish at the helm of a titan. Go alone, team up with 
 
 **Free. No account, no installer.** &nbsp;·&nbsp; [How to install](#download) &nbsp;·&nbsp; [Controls](#controls) &nbsp;·&nbsp; [Play with friends](#play-with-friends) &nbsp;·&nbsp; [Every ship](#every-ship-boss-and-station)
 
-`Space combat` `Ship building` `Destruction` `Roguelike campaign` `Wave survival` `Online co-op` `PvP` `Singleplayer`
+`Space combat` `Ship building` `Destruction` `Roguelike campaign` `Wave survival` `Online co-op` `Local multiplayer` `PvP` `Singleplayer`
 
 ![The title screen](images/title-screen.jpg)
 
@@ -50,7 +50,7 @@ One small ship. Wave after wave of enemies. Haul in the cargo containers they le
 
 Want it faster, slower or completely over the top? Behind the small **Debug** button before a run, sliders set the XP you gain, how much salvage and how many golden pods drop, and how strong the upgrades are, from a quarter of the usual to three times as much. Easier settings pay fewer credits. In co-op, the host sets them for everyone.
 
-Stack a weapon to 6, carry its partner system and grab a pod to turn it into one of **23 super weapons**. Gatlings become the Storm of Iron, lasers the Prism Beam, and nukes, of course, Doomsday. A small icon under each weapon shows the partner it needs.
+Stack a weapon to 6, carry its partner system and grab a pod to turn it into one of **23 super weapons**. Gatlings become the Storm of Iron, the reactor lance the Sunspear, which destroys whatever it touches in one shot, lasers the Prism Beam, and nukes, of course, Doomsday. A small icon under each weapon shows the partner it needs.
 
 Some upgrades have a catch. Orange **trade-off** cards give more than usual and take something away, like a third more damage for a quarter less hull. Purple **cursed** cards are for the brave: an unstable reactor doubles your damage, but your ship explodes when half its hull is gone.
 
@@ -99,6 +99,14 @@ For a real sense of scale, take a small craft, such as the **Gnat** interceptor,
 
 ![The siege gun fires](images/siege-gun.jpg)
 
+### Share the sofa
+
+**Local play** is for two to four of you at one PC, on one screen. Everyone picks up a controller and presses A (Cross) to join, and one of you can use the keyboard and mouse instead. Fight the computer together, fight each other, or play **winner stays on**: the winner keeps the same battered ship, the loser joins the back of the queue, and the arena closes in on anyone who takes too long.
+
+![Three players choose their ships for local play](images/local-play.jpg)
+
+![Winner stays on: a tiny Skiff takes on a Buccaneer](images/winner-stays-on.jpg)
+
 ### Bring your friends
 
 Two to five of you can play the campaign, survivors or skirmish online, together or against each other. In the campaign you share a star map and vote on where to jump, each with your own ship and your own credits. Afterwards the recap crowns the best player, and the host's leaderboard remembers it. Friends can even join in the middle of a battle. Feeling brave? Turn on friendly fire.
@@ -123,6 +131,7 @@ Lose your ship in co-op survivors and you're not out of it. Pick one of five fig
 - **Fifty-five space stations,** each with a trick of its own: a siege gun with one enormous cannon, a caged black hole, a clock that turns back time, a giant saw, and a phoenix that rises again.
 - **An encyclopaedia** with the story of every race, every ship and station, and every weapon and upgrade, shown at work in small live battles.
 - **The ANDY,** a tractor beam mine that drags enemy ships into a heap and draws their fire.
+- **Local play** for two to four on one screen, with controllers.
 - **Hyperspace:** jump across the battlefield, or ram straight through the enemy as a glorious last resort.
 - **Go dark:** switch off the engines, lights and shields and drift. It's no use at all, and it looks great.
 - **Self-destruct:** sirens, a ten-second countdown, and a very large bang.
@@ -266,11 +275,26 @@ Plug in or pair an Xbox or PlayStation controller and press a button. The game s
 
 You'll still need a keyboard to type names and invitations.
 
+### Local play
+
+| | Controller | Keyboard and mouse |
+|---|---|---|
+| Fly | Left stick: the ship goes where you point | The keys for thrust and turning |
+| Aim | Right stick, or let it aim at the nearest enemy | Mouse |
+| First / second weapon | RT / LT, or R2 / L2 | Left / right button |
+| Speed boost | RB / R1 | Shift |
+| Small wheel: jump, ram, self-destruct, go dark and systems | Hold LB / L1, point with the right stick, let go | Hold Q, point, let go |
+| Pause | Menu / Options | Esc |
+
+All your other guns fire by themselves. The keyboard player joins with Enter.
+
 ### Changing the controls
 
 Want different keys or buttons? Change any of them in **Settings**, on the main menu or the pause menu. Full screen, graphics quality, the ship's computer, sound and music volume are there too. If the game runs slowly, try a lower graphics quality or resolution there first. **Speed test**, on the Credits screen, shows how well your PC copes with big battles.
 
 ## Play with friends
+
+All at one computer? Choose **Local play** on the main menu. The rest of this is for playing online.
 
 One of you hosts, and the game runs on that person's computer. **Everyone needs the same version of the game.**
 
