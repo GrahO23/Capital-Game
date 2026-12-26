@@ -46,35 +46,48 @@ Or open the **ship builder** from the main menu, where everything is free and a 
 
 ### Survive the waves
 
-One small ship. Wave after wave of enemies. Haul in the salvage they leave with your tractor beam to level up, choose one of three upgrades each time, and grow from a corvette into a monster. Your ship only has room for so many weapons and systems, so choose what to stack and what to give up. Each extra copy of a bonus adds a little less, and from wave 11 the enemy gets tougher fast. Don't like the cards? You get two re-rolls every ten waves and up to five bans a run, or you can skip. Hunt the golden elites for salvage pods, which hold the rarest upgrades, but be quick, because they burn out. Bosses arrive every fifth wave, and from wave 8 you'll be sent to attack enemy space stations. In too deep? Jump away, and you have about 10 seconds before they come after you. Choose Easy, Normal, Hard or Brutal.
+One small ship. Wave after wave of enemies. Haul in the cargo containers they leave with your tractor beam to level up, choose one of three upgrades each time, and grow from a corvette into a monster. Your ship only has room for so many weapons and systems, so choose what to stack and what to give up. Each extra copy of a bonus adds a little less, and from wave 11 the enemy gets tougher fast. Don't like the cards? You get two re-rolls every ten waves and up to five bans a run, or you can skip. Hunt the golden elites for their golden pods, which hold the rarest upgrades, but be quick, because they burn out. Bosses arrive every fifth wave, a mega boss waits at wave 30, and from wave 8 you'll be sent to attack enemy space stations. In too deep? Jump away, and you have about 10 seconds before they come after you. Choose Easy, Normal, Hard or Brutal.
 
-Want it faster, slower or completely over the top? Sliders set the XP you gain, how much salvage and how many golden pods drop, and how strong the upgrades are, from a quarter of the usual to three times as much. In co-op, the host sets them for everyone.
+Want it faster, slower or completely over the top? Behind the small **Debug** button before a run, sliders set the XP you gain, how much salvage and how many golden pods drop, and how strong the upgrades are, from a quarter of the usual to three times as much. Easier settings pay fewer credits. In co-op, the host sets them for everyone.
 
 Stack a weapon to 6, carry its partner system and grab a pod to turn it into one of **23 super weapons**. Gatlings become the Storm of Iron, lasers the Prism Beam, and nukes, of course, Doomsday. A small icon under each weapon shows the partner it needs.
 
 Some upgrades have a catch. Orange **trade-off** cards give more than usual and take something away, like a third more damage for a quarter less hull. Purple **cursed** cards are for the brave: an unstable reactor doubles your damage, but your ship explodes when half its hull is gone.
 
-![A salvage pod offers a cursed card](images/cursed-card.jpg)
+![A golden pod offers a cursed card](images/cursed-card.jpg)
 
-![A salvage pod offers a super weapon](images/super-weapon-card.jpg)
+![A golden pod offers a super weapon](images/super-weapon-card.jpg)
 
 ![Twelve of the super weapons](images/super-weapons.jpg)
 
 ![Attacking an enemy citadel in survivors](images/citadel.jpg)
 
-### Win the aliens over
+### Face the mega bosses
 
-Everyone starts out human, but what you win in survivors is yours for good. Beat wave 10 for a bigger starting ship and wave 20 for a new starting weapon. Then, before wave 30, choose which race to face. Destroy their flagship and they join you, from their smallest ship to their giants.
+Wave 30 belongs to a monster about three times the size of a titan, and every race has one. You choose which to fight from three of them. Shoot out the ringed power nodes to tear off its sections, and each attack stops with the section that made it. Only when they're all gone does the core open, and then the real trouble starts. The Junklord charges with a buzzsaw. All Souls sends the pieces you tore off back at you. The Devourer breathes you in.
 
-There are ten races to win. Here are three of them:
+![The Sovereign, the human mega boss, against a titan](images/sovereign.jpg)
 
-- **The Vask** board crippled ships, swing enemies about on harpoons and patch themselves up with wreckage.
-- **The Hollow** raise the ships they destroy to fight for them, and fly on without a bridge or a reactor. They never have shields.
-- **The Myrr** slip through battles under a cloak at more than twice the speed, then strike. Just don't let anything hit you back.
+![Ten alien mega bosses](images/mega-bosses.jpg)
 
-The Korrad come last, once you have all the others. For each race after your first, beat wave 30 in an alien ship or on a harder level. In co-op, everyone in the game gets the reward.
+### Fill your hangar
 
-![The hangar, where you choose your race, ship and weapon](images/hangar.jpg)
+Every run earns credits, even one that ends badly, and what you buy with them is yours for good.
+
+- **Races:** everyone starts out human. Ten alien races are for sale, each with its own way to fight. The Vask board crippled ships and swing enemies about on harpoons, the Hollow raise the ships they destroy, and the Myrr slip through battles under a cloak.
+- **Ships:** start your next run in something bigger. It comes with better weapons, but the run begins in a later wave.
+- **Capital ships:** three for each race, each with a trick no other ship has.
+- **Perks and upgrades:** take three fighters along, get a fourth card in every choice, or come back once from the dead. You can refund your upgrades in full whenever you like.
+
+Getting too good? Add up to six **challenge levels**, each with a rule against you and 20% more pay. In co-op, everyone gets paid.
+
+![The hangar, where you spend your credits](images/hangar.jpg)
+
+### Command a capital ship
+
+All 33 have a trick of their own, and a weak spot that stops it. The **Carrier** launches waves of fighters and torpedo bombers. The **Press Gang** cuts the guns off other ships and bolts them on. The **Gravedigger** raises whole wrecks to fight beside it. The **Maw** swallows small ships, and the **Trisection** splits into three when it's badly hurt. Fly any of them in skirmish or test mode, or save up for them in survivors.
+
+![Three capital ships of the Vask in the hangar](images/capital-ships.jpg)
 
 ### Settle it in a skirmish
 
@@ -98,9 +111,11 @@ Lose your ship in co-op survivors and you're not out of it. Pick one of five fig
 
 ## Features
 
-- **197 ships, bosses and stations** from eleven races, and you can fly every one of them in skirmish and test mode.
+- **241 ships, bosses and stations** from eleven races, and you can fly every one of them in skirmish and test mode.
 - **Twenty-three kinds of weapon.** Gatlings, lasers, ion beams, missiles, torpedoes, mass drivers and nukes, plus fifteen special weapons: throw a burning sun, knock a ship dark with an EMP, drag it about with a tractor beam, spear a ship on a harpoon and swing it into its friends, open a black hole, turn an enemy's guns on its own fleet, or fire a beam that goes through everything in line.
-- **Ten alien races to win** in survivors, each with its own ships, weapons and tricks, and a hangar to choose them in.
+- **Eleven mega bosses** that come apart section by section, one for every race.
+- **Thirty-three capital ships,** each with a trick of its own.
+- **A hangar to fill** in survivors, with ten alien races, 121 ships, perks and permanent upgrades to spend your credits on.
 - **Twenty-three super weapons** to discover in survivors, one for every weapon that takes a slot.
 - **Fifteen ship systems,** including a cloak, a blink drive, boarding pods that try to capture crippled enemies, and a phoenix core that brings you back from the dead.
 - **Enemies with your weapons:** in survivors and the campaign, capital ships bring special weapons and later nukes, and some golden elites have a super weapon.
@@ -115,7 +130,7 @@ Lose your ship in co-op survivors and you're not out of it. Pick one of five fig
 - **Eight star systems** to fight in, with lava worlds, ringed giants, nebulas and a black hole.
 - **Asteroids** to hide behind, shatter, or harpoon and throw at somebody. Just don't boost into one.
 - **Nebulas:** thick gas hides your ship, charged gas throws lightning between ships, and fuel gas goes up in flames.
-- **Ship graveyards:** hide behind dead warships, set off the ones whose reactors still flicker, or raid a broken titan for its salvage pod.
+- **Ship graveyards:** hide behind dead warships, set off the ones whose reactors still flicker, or raid a broken titan for its golden pod.
 - **Ships that show the damage:** hulls burn and trail smoke, and shields crack, spark and shatter.
 - **Twenty-five synth tracks,** from dance to vast and atmospheric, with special ones for capital ships and bosses.
 - **Hardcore co-op survivors:** lose your ship and you lose every upgrade with it.
@@ -134,7 +149,7 @@ Lose your ship in co-op survivors and you're not out of it. Pick one of five fig
 
 ![Thick, charged and fuel gas, and the map that warns you about them](images/nebula-gas.jpg)
 
-![A titan torn in two, with a salvage pod in the gap](images/broken-titan.jpg)
+![A titan torn in two, with a golden pod in the gap](images/broken-titan.jpg)
 
 ![A battleship before and after going dark](images/go-dark.jpg)
 
@@ -171,7 +186,7 @@ Lose your ship in co-op survivors and you're not out of it. Pick one of five fig
 
 ## Every ship, boss and station
 
-All 197 of them, race by race and all to the same scale. Click the picture to see it full size.
+All 241 of them, race by race and all to the same scale. Click the picture to see it full size.
 
 [![Every ship, boss and station in Capital, by race and to the same scale](images/every-ship-small.jpg)](images/every-ship.jpg)
 
@@ -197,7 +212,7 @@ The game opens full screen. Press **F11** for a window, and use **Quit** on the 
 |---|---|
 | **System** | Windows 10 or 11, 64-bit |
 | **Graphics** | A card that supports DirectX 12. The biggest battles need a good one |
-| **Storage** | About 1.6 GB free while you unpack it. The download is about 752 MB |
+| **Storage** | About 2.5 GB free while you unpack it. The download is about 1.07 GB |
 | **Controls** | Keyboard and mouse, or an Xbox or PlayStation controller |
 | **Co-op** | An internet connection, and the same version of the game for everyone |
 
@@ -277,7 +292,7 @@ One of you hosts, and the game runs on that person's computer. **Everyone needs 
 
 **The campaign together.** You share one map and vote on where to jump. You each have your own ship, credits and shipyard. If your ship is lost but the others get through, you get it back damaged. The campaign ends if you're all lost in the same battle. It's saved on the host's computer, so the same person should host next time.
 
-**Survivors together.** You each have your own ship and upgrades, and pick your race in the hangar from the lobby. Salvage counts for the whole party, whoever picks it up. Every level and every pod gives each of you a choice of three, with 20 seconds to pick. If you lose your ship, you choose one of five fighters and fly it until the wave is beaten, then get your ship back. The run ends if every ship is lost at once. With **hardcore** switched on in the lobby, a lost ship takes all its upgrades with it and you start again.
+**Survivors together.** You each have your own ship and upgrades, and choose your race, ship and perks in the hangar from the lobby. Everyone earns credits. Salvage counts for the whole party, whoever picks it up. Every level and every pod gives each of you a choice of three, with 20 seconds to pick. If you lose your ship, you choose one of five fighters and fly it until the wave is beaten, then get your ship back. The run ends if every ship is lost at once. With **hardcore** switched on in the lobby, a lost ship takes all its upgrades with it and you start again.
 
 **Joining late.** Friends can join while a game is going on. Everyone in it can copy the invitation from **Lobby code** in the Esc menu.
 
@@ -286,7 +301,7 @@ One of you hosts, and the game runs on that person's computer. **Everyone needs 
 ## Good to know
 
 - Capital is an early version, so expect rough edges and battles that are too easy or too hard. If something goes wrong, please tell the friend who sent you here.
-- Your campaign, your best survivors runs and the races you've won are saved on your computer, and carry over when you download a new version.
+- Your campaign, your best survivors runs, your credits and everything in your hangar are saved on your computer, and carry over when you download a new version.
 
 ## Credits
 
