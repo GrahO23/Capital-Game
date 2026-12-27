@@ -8,7 +8,7 @@
 
 Start in a tiny corvette. Finish at the helm of a titan. Go alone, team up with friends, or blow them out of the sky.
 
-## [⬇ Download the latest version for Windows](https://github.com/GrahO23/Capital-Game/releases/latest)
+## [⬇ Download the latest version for Windows or Mac](https://github.com/GrahO23/Capital-Game/releases/latest)
 
 **Free. No account, no installer.** &nbsp;·&nbsp; [How to install](#download) &nbsp;·&nbsp; [Controls](#controls) &nbsp;·&nbsp; [Play with friends](#play-with-friends) &nbsp;·&nbsp; [Every ship](#every-ship-boss-and-station)
 
@@ -101,7 +101,7 @@ For a real sense of scale, take a small craft, such as the **Gnat** interceptor,
 
 ### Share the sofa
 
-**Local play** is for two to four of you at one PC, on one screen. Everyone picks up a controller and presses A (Cross) to join, and one of you can use the keyboard and mouse instead. Fight the computer together, fight each other, or play **winner stays on**: the winner keeps the same battered ship, the loser joins the back of the queue, and the arena closes in on anyone who takes too long.
+**Local play** is for two to four of you at one computer, on one screen. Everyone picks up a controller and presses A (Cross) to join, and one of you can use the keyboard and mouse instead. Fight the computer together, fight each other, or play **winner stays on**: the winner keeps the same battered ship, the loser joins the back of the queue, and the arena closes in on anyone who takes too long.
 
 ![Three players choose their ships for local play](images/local-play.jpg)
 
@@ -214,7 +214,9 @@ All 241 of them, race by race and all to the same scale. Click the picture to se
 
 ## Download
 
-**[Go to the latest version](https://github.com/GrahO23/Capital-Game/releases/latest)**. Under **Assets**, click the file that starts with **Capital-Windows**. Ignore the two "Source code" files, which GitHub adds by itself.
+**[Go to the latest version](https://github.com/GrahO23/Capital-Game/releases/latest)**. Under **Assets**, click the file that starts with **Capital-Windows** or **Capital-Mac**. Ignore the two "Source code" files, which GitHub adds by itself.
+
+### On Windows
 
 1. Right-click the downloaded zip, choose **Extract All**, and open the new folder.
 2. Double-click **Capital**.
@@ -222,7 +224,17 @@ All 241 of them, race by race and all to the same scale. Click the picture to se
 
 If Windows blocks the game and there is no **Run anyway** button, your PC has Smart App Control turned on. It makes no exceptions for single apps, so the game won't run while it is on.
 
-The game opens full screen. Press **F11** for a window, and use **Quit** on the menu to leave.
+### On a Mac
+
+1. Double-click the downloaded zip, if your Mac hasn't unpacked it already, and drag **Capital** into **Applications**.
+2. Double-click **Capital**. Your Mac will say it couldn't check the app. That appears because this is a home-made game that hasn't been through Apple's paid check. Click **Done**, not **Move to Bin** (or **Trash**).
+3. Open **System Settings**, then **Privacy & Security**, and scroll down to **Security**. Click **Open Anyway** beside Capital, and enter your Mac password. The button is there for about an hour after you tried to open the game.
+
+You only need to do that once for each version. Apple explains it [on its support page](https://support.apple.com/guide/mac-help/open-a-mac-app-from-an-unidentified-developer-mh40616/mac).
+
+### Then
+
+The game opens full screen. On Windows, press **F11** for a window, and use **Quit** on the menu to leave.
 
 **First time?** Pick **Test** to try any ship and its weapons, then start a campaign or survivors.
 
@@ -230,13 +242,12 @@ The game opens full screen. Press **F11** for a window, and use **Quit** on the 
 
 | | |
 |---|---|
-| **System** | Windows 10 or 11, 64-bit |
-| **Graphics** | A card that supports DirectX 12. The biggest battles need a good one |
-| **Storage** | About 2.5 GB free while you unpack it. The download is about 1.07 GB |
+| **System** | Windows 10 or 11, 64-bit, or a Mac with macOS 11 or later |
+| **Graphics** | On Windows, a card that supports DirectX 12. On a Mac, best with an Apple chip (M1 or later). The biggest battles need a good one |
+| **Storage** | About 2.5 GB free while you unpack it. The download is about 1.1 GB |
 | **Controls** | Keyboard and mouse, or an Xbox or PlayStation controller |
 | **Co-op** | An internet connection, and the same version of the game for everyone |
 
-There's no Mac download at the moment.
 
 ## Controls
 
