@@ -8,7 +8,7 @@
 
 Start in a tiny corvette. Finish at the helm of a titan. Go alone, team up with friends, or blow them out of the sky.
 
-## [⬇ Download the latest version for Windows or Mac](https://github.com/GrahO23/Capital-Game/releases/latest)
+## ⬇ Download for [Windows](https://github.com/GrahO23/Capital-Game/releases/latest) or [Mac](https://github.com/GrahO23/Capital-Game/releases/download/0.94/Capital-Mac-0.94.zip)
 
 **Free. No account, no installer.** &nbsp;·&nbsp; [How to install](#download) &nbsp;·&nbsp; [Controls](#controls) &nbsp;·&nbsp; [Play with friends](#play-with-friends) &nbsp;·&nbsp; [Every ship](#every-ship-boss-and-station)
 
@@ -77,11 +77,13 @@ Every run earns credits, even one that ends badly, and what you buy with them is
 - **Races:** everyone starts out human. Ten alien races are for sale, each with its own way to fight. The Vask board crippled ships and swing enemies about on harpoons, the Hollow raise the ships they destroy, and the Myrr slip through battles under a cloak.
 - **Ships:** start your next run in something bigger. It comes with better weapons, and flattens the early waves.
 - **Capital ships:** three for each race, each with a trick no other ship has.
-- **Perks and upgrades:** take three fighters along, get a fourth card in every choice, or come back once from the dead. You can refund your upgrades in full whenever you like.
+- **Perks and upgrades:** take three fighters along, start with drones that weld lost parts back on, get a fourth card in every choice, or come back once from the dead. You can refund your upgrades in full whenever you like.
 
 Getting too good? Add up to six **challenge levels**, each with a rule against you and 20% more pay. In co-op, everyone gets paid, and with two or more of you, friendly fire pays 20% extra and hardcore 40%.
 
 ![The hangar, where you spend your credits](images/hangar.jpg)
+
+![The six perks in the hangar](images/hangar-perks.jpg)
 
 ### Command a capital ship
 
@@ -151,6 +153,7 @@ Lose your ship in co-op survivors and you're not out of it. Pick one of five fig
 - **Recap and leaderboard** after every game, with titles for the best and the worst flying.
 - **Test mode:** bring in anything, fly anything, and see what happens.
 - **Xbox and PlayStation controllers,** for flying, fighting and every menu.
+- **Ready sounds** that tell you when a slow weapon can fire again.
 - **Graphics settings** for slower and faster PCs, and you can change any key or button.
 
 ![Twelve of the special weapons](images/special-weapons.jpg)
@@ -214,7 +217,8 @@ All 241 of them, race by race and all to the same scale. Click the picture to se
 
 ## Download
 
-**[Go to the latest version](https://github.com/GrahO23/Capital-Game/releases/latest)**. Under **Assets**, click the file that starts with **Capital-Windows** or **Capital-Mac**. Ignore the two "Source code" files, which GitHub adds by itself.
+- **Windows:** [go to the latest version](https://github.com/GrahO23/Capital-Game/releases/latest). Under **Assets**, click the file that starts with **Capital-Windows**. Ignore the two "Source code" files, which GitHub adds by itself.
+- **Mac:** [download version 0.94](https://github.com/GrahO23/Capital-Game/releases/download/0.94/Capital-Mac-0.94.zip), the newest one for Mac.
 
 ### On Windows
 
