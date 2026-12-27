@@ -124,7 +124,7 @@ Lose your ship in co-op survivors and you're not out of it. Pick one of five fig
 ## Features
 
 - **241 ships, bosses and stations** from eleven races, and you can fly every one of them in skirmish and test mode.
-- **Thirty-nine kinds of weapon.** Gatlings, lasers, ion beams, missiles, torpedoes, mass drivers and nukes, plus thirty-one special weapons: line up one perfect shot with the sniper cannon, spray a hull with hungry nanites, blow up an enemy's own shield around it, throw a burning sun, knock a ship dark with an EMP, spear one on a harpoon and swing it into its friends, or open a black hole.
+- **Forty-one kinds of weapon.** Gatlings, close-in guns, lasers, ion beams, missiles, torpedoes, mass drivers and nukes, plus thirty-one special weapons: line up one perfect shot with the sniper cannon, spray a hull with hungry nanites, blow up an enemy's own shield around it, throw a burning sun, knock a ship dark with an EMP, spear one on a harpoon and swing it into its friends, or open a black hole.
 - **Eleven mega bosses** that come apart section by section, one for every race.
 - **Thirty-three capital ships,** each with a trick of its own.
 - **A hangar to fill** in survivors, with ten alien races, 121 ships, perks and permanent upgrades to spend your credits on.
