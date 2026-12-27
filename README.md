@@ -46,7 +46,7 @@ Or open the **ship builder** from the main menu, where everything is free and a 
 
 ### Survive the waves
 
-One small ship. Wave after wave of enemies. Haul in the cargo containers they leave with your tractor beam to level up, choose one of three upgrades each time, and grow from a corvette into a monster. Your ship only has room for so many weapons and systems, so choose what to stack and what to give up. Each extra copy of a bonus adds a little less, and from wave 11 the enemy gets tougher fast. Don't like the cards? You get two re-rolls every ten waves and up to five bans a run, or you can skip. Hunt the golden elites for their golden pods, which hold the rarest upgrades, but be quick, because they burn out. Bosses arrive every fifth wave, a mega boss waits at wave 30, and from wave 8 you'll be sent to attack enemy space stations. In too deep? Jump away, and you have about 10 seconds before they come after you. Choose Easy, Normal, Hard or Brutal.
+One small ship. Wave after wave of enemies. Haul in the cargo containers they leave with your tractor beam to level up, choose one of four upgrades each time, and grow from a corvette into a monster. Your ship only has room for so many weapons and systems, so choose what to stack and what to give up. Each extra copy of a bonus adds a little less, and from wave 11 the enemy gets tougher fast. Don't like the cards? You get two re-rolls every ten waves and up to five bans a run, or you can skip. Hunt the golden elites for their golden pods, which hold the rarest upgrades, but be quick, because they burn out. Bosses arrive every fifth wave, a mega boss waits at wave 30, and from wave 8 you'll be sent to attack enemy space stations. In too deep? Jump away, and you have about 10 seconds before they come after you. Choose Easy, Normal, Hard or Brutal.
 
 Want it faster, slower or completely over the top? Behind the small **Debug** button before a run, sliders set the XP you gain, how much salvage and how many golden pods drop, and how strong the upgrades are, from a quarter of the usual to three times as much. Easier settings pay fewer credits. In co-op, the host sets them for everyone.
 
@@ -77,7 +77,7 @@ Every run earns credits, even one that ends badly, and what you buy with them is
 - **Races:** everyone starts out human. Ten alien races are for sale, each with its own way to fight. The Vask board crippled ships and swing enemies about on harpoons, the Hollow raise the ships they destroy, and the Myrr slip through battles under a cloak.
 - **Ships:** start your next run in something bigger. It comes with better weapons, and flattens the early waves.
 - **Capital ships:** three for each race, each with a trick no other ship has.
-- **Perks and upgrades:** take three fighters along, send out drones that weld lost parts back on, get a fourth card in every choice, or come back once from the dead. You can refund your upgrades in full whenever you like.
+- **Perks and upgrades:** take three fighters along, send out drones that weld lost parts back on, get a fifth card in every choice, or come back once from the dead. You can refund your upgrades in full whenever you like.
 
 Getting too good? Add up to six **challenge levels**, each with a rule against you and 20% more pay. In co-op, everyone gets paid, and with two or more of you, friendly fire pays 20% extra and hardcore 40%.
 
@@ -113,7 +113,7 @@ For a real sense of scale, take a small craft, such as the **Gnat** interceptor,
 
 Two to five of you can play the campaign, survivors or skirmish online, together or against each other. In the campaign you share a star map and vote on where to jump, each with your own ship and your own credits. Afterwards the recap crowns the best player, and the host's leaderboard remembers it. Friends can even join in the middle of a battle, or straight from your **Discord** status. Feeling brave? Turn on friendly fire.
 
-In co-op survivors, every golden pod is a **jackpot**. Your ships race past on a reel until it stops on one lucky player, who picks a golden card while everyone else watches.
+In co-op survivors, every golden pod is a **jackpot**. Your ships race past on a reel until it stops on one lucky player, who picks a golden card while everyone else watches. Each one you miss raises your chance of winning the next.
 
 ![The reel stops, and one player hits the jackpot](images/jackpot.jpg)
 
@@ -344,7 +344,7 @@ One of you hosts, and the game runs on that person's computer. **Everyone needs 
 
 **The campaign together.** You share one map and vote on where to jump. You each have your own ship, credits and shipyard. If your ship is lost but the others get through, you get it back damaged. The campaign ends if you're all lost in the same battle. It's saved on the host's computer, so the same person should host next time.
 
-**Survivors together.** You each have your own ship and upgrades, and choose your race, ship and perks in the hangar from the lobby. The host sets the difficulty and the rules, and everyone can see them and what they pay. Everyone earns credits. Salvage counts for the whole party, whoever picks it up. Every level and every pod gives each of you a choice of three, with 20 seconds to pick. If you lose your ship, you choose one of five fighters and fly it until the wave is beaten, then get your ship back. The run ends if every ship is lost at once. With **hardcore** switched on in the lobby, a lost ship takes all its upgrades with it and you start again.
+**Survivors together.** You each have your own ship and upgrades, and choose your race, ship and perks in the hangar from the lobby. The host sets the difficulty and the rules, and everyone can see them and what they pay. Everyone earns credits. Salvage counts for the whole party, whoever picks it up. Every level gives each of you a choice of four, with 20 seconds to pick, and each golden pod goes to one of you. If you lose your ship, you choose one of five fighters and fly it until the wave is beaten, then get your ship back. The run ends if every ship is lost at once. With **hardcore** switched on in the lobby, a lost ship takes all its upgrades with it and you start again.
 
 **Joining late.** Friends can join while a game is going on. Everyone in it can copy the invitation from **Lobby code** in the Esc menu.
 
