@@ -77,13 +77,13 @@ Every run earns credits, even one that ends badly, and what you buy with them is
 - **Races:** everyone starts out human. Ten alien races are for sale, each with its own way to fight. The Vask board crippled ships and swing enemies about on harpoons, the Hollow raise the ships they destroy, and the Myrr slip through battles under a cloak.
 - **Ships:** start your next run in something bigger. It comes with better weapons, and flattens the early waves.
 - **Capital ships:** three for each race, each with a trick no other ship has.
-- **Perks and upgrades:** take three fighters along, start with drones that weld lost parts back on, get a fourth card in every choice, or come back once from the dead. You can refund your upgrades in full whenever you like.
+- **Perks and upgrades:** take three fighters along, send out drones that weld lost parts back on, get a fourth card in every choice, or come back once from the dead. You can refund your upgrades in full whenever you like.
 
 Getting too good? Add up to six **challenge levels**, each with a rule against you and 20% more pay. In co-op, everyone gets paid, and with two or more of you, friendly fire pays 20% extra and hardcore 40%.
 
 ![The hangar, where you spend your credits](images/hangar.jpg)
 
-![The six perks in the hangar](images/hangar-perks.jpg)
+![Permanent upgrades in the hangar](images/hangar-upgrades.jpg)
 
 ### Command a capital ship
 
