@@ -50,7 +50,7 @@ One small ship. Wave after wave of enemies. Haul in the cargo containers they le
 
 Want it faster, slower or completely over the top? Behind the small **Debug** button before a run, sliders set the XP you gain, how much salvage and how many golden pods drop, and how strong the upgrades are, from a quarter of the usual to three times as much. Easier settings pay fewer credits. In co-op, the host sets them for everyone.
 
-Stack a weapon to 6, carry its partner system and grab a pod to turn it into one of **23 super weapons**. Gatlings become the Storm of Iron, the reactor lance the Sunspear, which destroys whatever it touches in one shot, lasers the Prism Beam, and nukes, of course, Doomsday. A small icon under each weapon shows the partner it needs.
+Stack a weapon to 6, carry its partner system and grab a pod to turn it into one of **39 super weapons**. Gatlings become the Storm of Iron, the reactor lance the Sunspear, which destroys whatever it touches in one shot, lasers the Prism Beam, and nukes, of course, Doomsday. A small icon under each weapon shows the partner it needs.
 
 Some upgrades have a catch. Orange **trade-off** cards give more than usual and take something away, like a third more damage for a quarter less hull. Purple **cursed** cards are for the brave: an unstable reactor doubles your damage, but your ship explodes when half its hull is gone.
 
@@ -111,6 +111,10 @@ For a real sense of scale, take a small craft, such as the **Gnat** interceptor,
 
 Two to five of you can play the campaign, survivors or skirmish online, together or against each other. In the campaign you share a star map and vote on where to jump, each with your own ship and your own credits. Afterwards the recap crowns the best player, and the host's leaderboard remembers it. Friends can even join in the middle of a battle, or straight from your **Discord** status. Feeling brave? Turn on friendly fire.
 
+In co-op survivors, every golden pod is a **jackpot**. Your ships race past on a reel until it stops on one lucky player, who picks a golden card while everyone else watches.
+
+![The reel stops, and one player hits the jackpot](images/jackpot.jpg)
+
 Lose your ship in co-op survivors and you're not out of it. Pick one of five fighters and keep helping: launch torpedoes, repair your friends, drill into an enemy and blow up inside it, clamp on and drain its power, or pretend to be a giant.
 
 ![Choosing a fighter: torpedo, repair, rammer, jammer or decoy](images/choose-your-fighter.jpg)
@@ -120,16 +124,16 @@ Lose your ship in co-op survivors and you're not out of it. Pick one of five fig
 ## Features
 
 - **241 ships, bosses and stations** from eleven races, and you can fly every one of them in skirmish and test mode.
-- **Twenty-three kinds of weapon.** Gatlings, lasers, ion beams, missiles, torpedoes, mass drivers and nukes, plus fifteen special weapons: throw a burning sun, knock a ship dark with an EMP, drag it about with a tractor beam, spear a ship on a harpoon and swing it into its friends, open a black hole, turn an enemy's guns on its own fleet, or fire a beam that goes through everything in line.
+- **Thirty-nine kinds of weapon.** Gatlings, lasers, ion beams, missiles, torpedoes, mass drivers and nukes, plus thirty-one special weapons: line up one perfect shot with the sniper cannon, spray a hull with hungry nanites, blow up an enemy's own shield around it, throw a burning sun, knock a ship dark with an EMP, spear one on a harpoon and swing it into its friends, or open a black hole.
 - **Eleven mega bosses** that come apart section by section, one for every race.
 - **Thirty-three capital ships,** each with a trick of its own.
 - **A hangar to fill** in survivors, with ten alien races, 121 ships, perks and permanent upgrades to spend your credits on.
-- **Twenty-three super weapons** to discover in survivors, one for every weapon that takes a slot.
+- **Thirty-nine super weapons** to discover in survivors, one for every weapon that takes a slot.
 - **Fifteen ship systems,** including a cloak, a blink drive, boarding pods that try to capture crippled enemies, and a phoenix core that brings you back from the dead.
 - **Enemies with your weapons:** in survivors and the campaign, capital ships bring special weapons and later nukes, and some golden elites have a super weapon.
 - **Ten alien races,** each with its own ships and its own way of fighting.
 - **Fifty-five space stations,** each with a trick of its own: a siege gun with one enormous cannon, a caged black hole, a clock that turns back time, a giant saw, and a phoenix that rises again.
-- **An encyclopaedia** with the story of every race, every ship and station, and every weapon and upgrade, shown at work in small live battles.
+- **An encyclopaedia** that tells how the war began, with a chapter on every race and a tale for every ship, station, weapon and upgrade. It has a dry sense of humour, footnotes, and small live battles that show things at work.
 - **The ANDY,** a tractor beam mine that drags enemy ships into a heap and draws their fire.
 - **Local play** for two to four on one screen, with controllers.
 - **Hyperspace:** jump across the battlefield, or ram straight through the enemy as a glorious last resort.
@@ -150,6 +154,12 @@ Lose your ship in co-op survivors and you're not out of it. Pick one of five fig
 - **Graphics settings** for slower and faster PCs, and you can change any key or button.
 
 ![Twelve of the special weapons](images/special-weapons.jpg)
+
+![Six more special weapons, each with its super weapon](images/six-new-weapons.jpg)
+
+![Beam phasers open a gap in a shield, and ionic torpedoes fly in through it](images/beam-phaser.jpg)
+
+![Seven more, from the flak cannon to the marker](images/seven-new-weapons.jpg)
 
 ![A burning sun goes off](images/burning-sun.jpg)
 
