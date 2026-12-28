@@ -91,9 +91,11 @@ Getting too good? Add up to six **challenge levels**, each with a rule against y
 
 ### Show off
 
-There are **108 cosmetics** to collect, twelve each of hyperspace effects, engine trails, reactor explosions, shields, paint jobs, tracers, titles, nose art and arrival horns. They can't be bought and they don't change a fight. About one golden choice in five in survivors includes one, and every third command ship you beat in a row in the campaign brings another. Wear them from the **Cosmetics** tab in the hangar, and your friends see and hear them in co-op. Paint jobs and tracers don't show in skirmish, where colours mark the sides, and local play has no cosmetics.
+There are **198 cosmetics** to collect, 22 each of hyperspace effects, engine trails, reactor explosions, shields, paint jobs, tracers, titles, nose art and arrival horns. They can't be bought and they don't change a fight. About one golden choice in five in survivors includes one, and every third command ship you beat in a row in the campaign brings another. Ninety of them come out of the stories in the encyclopaedia, such as a shield of stained glass with one plain pane, or a grand piano fired from a scrap gun to announce you. Wear them from the **Cosmetics** tab in the hangar, and your friends see and hear them in co-op. Paint jobs and tracers don't show in skirmish, where colours mark the sides, and local play has no cosmetics.
 
 ![The Cosmetics tab in the hangar](images/cosmetics.jpg)
+
+![Tales of the galaxy: reactor explosions with a story](images/tales-of-the-galaxy.jpg)
 
 ![Ships with paint jobs and nose art](images/paint-jobs.jpg)
 
@@ -165,7 +167,7 @@ Lose your ship in co-op survivors and you're not out of it. Pick one of five fig
 - **Discord status** that shows what you're flying, with a Join button for your friends.
 - **Recap and leaderboard** after every game, with titles for the best and the worst flying.
 - **Eleven kinds of campaign mission,** from rescues and bounties to minefields and a wreck about to blow.
-- **108 cosmetics** to win and wear, from a rainbow jump to a solid gold hull.
+- **198 cosmetics** to win and wear, from a rainbow jump to a solid gold hull.
 - **Test mode:** bring in anything, fly anything, and see what happens.
 - **Xbox and PlayStation controllers,** for flying, fighting and every menu.
 - **Ready sounds** that tell you when a slow weapon can fire again.
@@ -233,7 +235,7 @@ All 241 of them, race by race and all to the same scale. Click the picture to se
 ## Download
 
 - **Windows:** [go to the latest version](https://github.com/GrahO23/Capital-Game/releases/latest). Under **Assets**, click the file that starts with **Capital-Windows**. Ignore the two "Source code" files, which GitHub adds by itself.
-- **Mac:** [download version 0.94](https://github.com/GrahO23/Capital-Game/releases/download/0.94/Capital-Mac-0.94.zip), the newest one for Mac. It can't join online games hosted on Windows with 0.97 yet, because everyone needs the same version.
+- **Mac:** [download version 0.94](https://github.com/GrahO23/Capital-Game/releases/download/0.94/Capital-Mac-0.94.zip), the newest one for Mac. It can't join online games hosted on Windows with 0.98 yet, because everyone needs the same version.
 
 ### On Windows
 
