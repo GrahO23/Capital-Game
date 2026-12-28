@@ -103,7 +103,7 @@ For a real sense of scale, take a small craft, such as the **Gnat** interceptor,
 
 ### Share the sofa
 
-**Local play** is for two to four of you at one computer, on one screen. Everyone picks up a controller and presses A (Cross) to join, and one of you can use the keyboard and mouse instead. Fight the computer together, fight each other, or play **winner stays on**: the winner keeps the same battered ship, the loser joins the back of the queue, and the arena closes in on anyone who takes too long.
+**Local play** is for two to four of you at one computer, on one screen. Everyone picks up a controller and presses A (Cross) to join, and one of you can use the keyboard and mouse instead. Fight the computer together, fight each other, or play **winner stays on**: the winner keeps the same battered ship, the loser joins the back of the queue, and the arena closes in on anyone who takes too long. You can play that one online too.
 
 ![Three players choose their ships for local play](images/local-play.jpg)
 
@@ -111,7 +111,7 @@ For a real sense of scale, take a small craft, such as the **Gnat** interceptor,
 
 ### Bring your friends
 
-Two to five of you can play the campaign, survivors or skirmish online, together or against each other. In the campaign you share a star map and vote on where to jump, each with your own ship and your own credits. Afterwards the recap crowns the best player, and the host's leaderboard remembers it. Friends can even join in the middle of a battle, or straight from your **Discord** status. Feeling brave? Turn on friendly fire.
+Two to five of you can play the campaign, survivors or skirmish online, together or against each other. In the campaign you share a star map and vote on where to jump, each with your own ship and your own credits. Afterwards the recap crowns the best player, and the host's leaderboard remembers it. Everyone picks a colour for their ship in the co-op lobby. Friends can even join in the middle of a battle, or straight from your **Discord** status. Feeling brave? Turn on friendly fire.
 
 In co-op survivors, every golden pod is a **jackpot**. Your ships race past on a reel until it stops on one lucky player, who picks a golden card while everyone else watches. Each one you miss raises your chance of winning the next.
 
@@ -138,10 +138,11 @@ Lose your ship in co-op survivors and you're not out of it. Pick one of five fig
 - **An encyclopaedia** that tells how the war began, with a chapter on every race and a tale for every ship, station, weapon and upgrade. It has a dry sense of humour, footnotes, and small live battles that show things at work.
 - **The ANDY,** a tractor beam mine that drags enemy ships into a heap and draws their fire.
 - **Local play** for two to four on one screen, with controllers.
+- **Winner stays on,** at one computer or online: two duel, and the rest queue and watch.
 - **Hyperspace:** jump across the battlefield, or ram straight through the enemy as a glorious last resort.
 - **Go dark:** switch off the engines, lights and shields and drift. It's no use at all, and it looks great.
 - **Self-destruct:** sirens, a ten-second countdown, and a very large bang.
-- **A ship's computer** that calls out the big moments, in your choice of three voices.
+- **A ship's computer** that calls out the big moments, in your choice of six voices, from a calm officer to a tin soldier.
 - **Eight star systems** to fight in, with lava worlds, ringed giants, nebulas and a black hole.
 - **Asteroids** to hide behind, shatter, or harpoon and throw at somebody. Just don't boost into one.
 - **Nebulas:** thick gas hides your ship, charged gas throws lightning between ships, and fuel gas goes up in flames.
@@ -218,7 +219,7 @@ All 241 of them, race by race and all to the same scale. Click the picture to se
 ## Download
 
 - **Windows:** [go to the latest version](https://github.com/GrahO23/Capital-Game/releases/latest). Under **Assets**, click the file that starts with **Capital-Windows**. Ignore the two "Source code" files, which GitHub adds by itself.
-- **Mac:** [download version 0.94](https://github.com/GrahO23/Capital-Game/releases/download/0.94/Capital-Mac-0.94.zip), the newest one for Mac.
+- **Mac:** [download version 0.94](https://github.com/GrahO23/Capital-Game/releases/download/0.94/Capital-Mac-0.94.zip), the newest one for Mac. It can't join online games hosted on Windows with 0.95 yet, because everyone needs the same version.
 
 ### On Windows
 
@@ -336,17 +337,19 @@ One of you hosts, and the game runs on that person's computer. **Everyone needs 
 
 1. Choose **Multiplayer**, then **Host a game**. If your computer asks whether Capital may use the network, allow it.
 2. Press **Open my game to the internet**, then **Copy**, and send the invitation to your friends. Send a new one each time you host, because the old one stops working.
-3. Once everyone is in, pick skirmish, survivors or the campaign and start it.
+3. Once everyone is in, pick skirmish, winner stays on, survivors or the campaign and start it.
 
 **If a friend can't connect,** your router may not have opened the way in. Open UDP port 24680 to your computer in the router's settings, or have everyone join a private network such as [Tailscale](https://tailscale.com) and type the address friends should use.
 
 **Skirmish.** Everyone picks a side, so it can be all of you against the computer, everyone against each other, or any mix. The host can add up to 40 computer ships.
 
+**Winner stays on.** Two players duel while the others queue and watch. The winner keeps their ship with a small repair, the loser goes to the back, and the next in line has 20 seconds to pick a ship. The longest winning streak makes the champion.
+
 **The campaign together.** You share one map and vote on where to jump. You each have your own ship, credits and shipyard. If your ship is lost but the others get through, you get it back damaged. The campaign ends if you're all lost in the same battle. It's saved on the host's computer, so the same person should host next time.
 
 **Survivors together.** You each have your own ship and upgrades, and choose your race, ship and perks in the hangar from the lobby. The host sets the difficulty and the rules, and everyone can see them and what they pay. Everyone earns credits. Salvage counts for the whole party, whoever picks it up. Every level gives each of you a choice of four, with 20 seconds to pick, and each golden pod goes to one of you. If you lose your ship, you choose one of five fighters and fly it until the wave is beaten, then get your ship back. The run ends if every ship is lost at once. With **hardcore** switched on in the lobby, a lost ship takes all its upgrades with it and you start again.
 
-**Joining late.** Friends can join while a game is going on. Everyone in it can copy the invitation from **Lobby code** in the Esc menu.
+**Joining late.** Friends can join while a game is going on. In survivors and the campaign they get a ship about as strong as everyone else's, and anyone who left and comes back gets their own. Everyone in the game can copy the invitation from **Lobby code** in the Esc menu.
 
 **Friendly fire.** The host can turn it on in the lobby. Weapons you aim yourself can then hit your own side. Explosions, rams and nuclear blasts hurt everyone either way.
 
