@@ -304,10 +304,10 @@ Plug in or pair an Xbox or PlayStation controller and press a button. The game s
 
 | Xbox | PlayStation | What it does |
 |---|---|---|
-| Left stick | Left stick | Fly where you point, and brake when you let go. Click it for the next control style |
-| Right stick | Right stick | Aim |
-| RT / LT / RB / X / Y | R2 / L2 / R1 / Square / Triangle | First to fifth weapon |
-| A | Cross | Speed boost |
+| Left stick | Left stick | Fly where you point, whichever way the ship faces, and brake when you let go. Click it for the next control style |
+| Right stick | Right stick | Turn the ship and aim. An arrow on a faint ring round your ship shows where, and turns gold on an enemy |
+| RT / RB / A / X / Y | R2 / R1 / Cross / Square / Triangle | First to fifth weapon |
+| LT | L2 | Speed boost |
 | LB | L1 | Weapons wheel: hold it, point with the right stick and let go |
 | B | Circle | Blink drive |
 | D-pad left / right | D-pad left / right | Cloak / boarding pods |
@@ -318,14 +318,16 @@ Plug in or pair an Xbox or PlayStation controller and press a button. The game s
 
 You'll still need a keyboard to type names and invitations.
 
-That's **twin stick**, the usual style. There are four more under **Controller** in Settings, where you can also set the vibration:
+That's **nose follows aim**, the usual style. There are four more under **Controller** in Settings, where you can also set the vibration:
 
 | Style | How it flies |
 |---|---|
+| Twin stick | The left stick turns the ship and moves it, and the right one only aims |
 | Lock on | Flick the right stick to choose a target. The guns stay on it and lead their shots |
-| Nose follows aim | The right stick turns the ship and the left one moves it any way, so you can back off while you fire |
 | Glide | The aim settles on enemies and glides from one to the next, and the ship drifts on when you let go |
 | Thrust and turn | Left stick up and down for thrust, sides to turn |
+
+Turn on **Auto fire** there and every weapon but your first fires by itself. Nuclear missiles, the Siege gun and the ANDY still wait for you.
 
 ### Local play
 
@@ -333,8 +335,8 @@ That's **twin stick**, the usual style. There are four more under **Controller**
 |---|---|---|
 | Fly | Left stick: the ship goes where you point | The keys for thrust and turning |
 | Aim | Right stick, or let it aim at the nearest enemy | Mouse |
-| First / second weapon | RT / LT, or R2 / L2 | Left / right button |
-| Speed boost | RB / R1 | Shift |
+| First / second weapon | RT / RB, or R2 / R1 | Left / right button |
+| Speed boost | LT / L2 | Shift |
 | Small wheel: jump, ram, self-destruct, go dark and systems | Hold LB / L1, point with the right stick, let go | Hold Q, point, let go |
 | Pause | Menu / Options | Esc |
 
@@ -342,7 +344,7 @@ All your other guns fire by themselves. The keyboard player joins with Enter.
 
 ### Changing the controls
 
-Want different keys or buttons? Change any of them in **Settings**, on the main menu or the pause menu. Full screen, graphics quality, the ship's computer, sound and music volume are there too. If the game runs slowly, try a lower graphics quality or resolution there first. **Speed test**, on the Credits screen, shows how well your PC copes with big battles.
+Want different keys or buttons? Change any of them in **Settings**, on the main menu or the pause menu. **Auto zoom** is there too: turn it on, and the view moves back as enemies close in and closer again when it's quiet. So are full screen, graphics quality, the ship's computer, and sound and music volume. If the game runs slowly, try a lower graphics quality or resolution there first. **Speed test**, on the Credits screen, shows how well your PC copes with big battles.
 
 ## Play with friends
 
