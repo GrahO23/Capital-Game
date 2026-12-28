@@ -235,7 +235,7 @@ All 241 of them, race by race and all to the same scale. Click the picture to se
 ## Download
 
 - **Windows:** [go to the latest version](https://github.com/GrahO23/Capital-Game/releases/latest). Under **Assets**, click the file that starts with **Capital-Windows**. Ignore the two "Source code" files, which GitHub adds by itself.
-- **Mac:** [download version 0.94](https://github.com/GrahO23/Capital-Game/releases/download/0.94/Capital-Mac-0.94.zip), the newest one for Mac. It can't join online games hosted on Windows with 0.98 or later, because its version is too old.
+- **Mac:** [download version 0.94](https://github.com/GrahO23/Capital-Game/releases/download/0.94/Capital-Mac-0.94.zip), the newest one for Mac. It can't join online games with the latest Windows version yet, because everyone needs the same one.
 
 ### On Windows
 
@@ -354,7 +354,7 @@ One of you hosts, and the game runs on that person's computer. **Everyone needs 
 
 1. Choose **Multiplayer** and type your name.
 2. Paste the invitation your friend sent you and press **Join**.
-3. Wait for the host to start. In a skirmish, pick your ship and your side first.
+3. In a skirmish, pick your ship and your side. Press **Ready** when you're set, and wait for the host to start.
 
 **From Discord.** With the Discord app running, friends can press **Join** on your status once you've opened your game to the internet, instead of pasting an invitation. They need to have opened the game once before. Whoever joins learns your internet address, just as they would from an invitation. You can change what your status shows, or turn it off, under **Discord status** in Settings. This is new, so tell us how it goes.
 
@@ -362,7 +362,7 @@ One of you hosts, and the game runs on that person's computer. **Everyone needs 
 
 1. Choose **Multiplayer**, then **Host a game**. If your computer asks whether Capital may use the network, allow it.
 2. Press **Open my game to the internet**, then **Copy**, and send the invitation to your friends. Send a new one each time you host, because the old one stops working.
-3. Once everyone is in, pick skirmish, winner stays on, survivors or the campaign and start it.
+3. Once everyone is in, pick skirmish, winner stays on, survivors or the campaign, and start it when your friends are **Ready**. If someone isn't, the game tells you who, and you can start anyway.
 
 **If a friend can't connect,** your router may not have opened the way in. Open UDP port 24680 to your computer in the router's settings, or have everyone join a private network such as [Tailscale](https://tailscale.com) and type the address friends should use.
 
