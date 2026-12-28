@@ -28,9 +28,13 @@ Ships here are more than a health bar. Every engine, gun, shield and sensor on e
 
 ### Fight your way across five sectors
 
-Plot a course across the star map with an enemy fleet closing in behind you. Every jump is a choice: pick a fight, raid a station, answer a distress call or limp to a shipyard. Some battles are fought among asteroids, dead ships or nebula gas, and the map warns you which. Damage stays with you, and at the end of each sector a command ship is waiting.
+Plot a course across the star map with an enemy fleet closing in behind you. Every jump is a choice: pick a fight, raid a station, answer a distress call or limp to a shipyard. Some battles are fought among asteroids, dead ships or nebula gas, and the map warns you which. Damage stays with you, and at the end of each sector a command ship is waiting. From the second sector on, it can come from any race.
 
-Lose your ship and the campaign is over, but your designs and unlocked ships carry on to the next one. Win, and a harder campaign opens with a better ship to start in. There are five levels to beat.
+Many of those choices lead to a **mission**. Bring a convoy through an ambush, hunt down a captain with a price on their head, or cripple a warship and take it alive. Race scavengers to a titan torn in two, or strip a wreck whose reactor could blow at any second. Some calls for help are traps. But ships you save remember it, and come to fight beside you against the sector's command ship.
+
+![Defending an outpost in a campaign mission](images/campaign-mission.jpg)
+
+Lose your ship and the campaign is over, but your designs and unlocked ships carry on to the next one. Win, and a harder campaign opens with a better ship to start in. There are five levels to beat, and from the second on, a random mega boss waits at the end.
 
 ![The campaign map, with the enemy fleet closing in from the left](images/campaign-map.jpg)
 
@@ -64,7 +68,7 @@ Some upgrades have a catch. Orange **trade-off** cards give more than usual and 
 
 ### Face the mega bosses
 
-Wave 30 belongs to a monster about three times the size of a titan, and every race has one. You choose which to fight from three of them. Shoot out the ringed power nodes to tear off its sections, and each attack stops with the section that made it. Only when they're all gone does the core open, and then the real trouble starts. The Junklord charges with a buzzsaw. All Souls sends the pieces you tore off back at you. The Devourer breathes you in.
+Wave 30 in survivors belongs to a monster about three times the size of a titan, and every race has one. You choose which to fight from three of them. Shoot out the ringed power nodes to tear off its sections, and each attack stops with the section that made it. Only when they're all gone does the core open, and then the real trouble starts. The Junklord charges with a buzzsaw. All Souls sends the pieces you tore off back at you. The Devourer breathes you in.
 
 ![The Sovereign, the human mega boss, against a titan](images/sovereign.jpg)
 
@@ -85,6 +89,14 @@ Getting too good? Add up to six **challenge levels**, each with a rule against y
 
 ![Permanent upgrades in the hangar](images/hangar-upgrades.jpg)
 
+### Show off
+
+There are **108 cosmetics** to collect, twelve each of hyperspace effects, engine trails, reactor explosions, shields, paint jobs, tracers, titles, nose art and arrival horns. They can't be bought and they don't change a fight. About one golden choice in five in survivors includes one, and every third command ship you beat in a row in the campaign brings another. Wear them from the **Cosmetics** tab in the hangar, and your friends see and hear them in co-op. Paint jobs and tracers don't show in skirmish, where colours mark the sides, and local play has no cosmetics.
+
+![The Cosmetics tab in the hangar](images/cosmetics.jpg)
+
+![Ships with paint jobs and nose art](images/paint-jobs.jpg)
+
 ### Command a capital ship
 
 All 33 have a trick of their own, and a weak spot that stops it. The **Carrier** launches waves of fighters and torpedo bombers. The **Press Gang** cuts the guns off other ships and bolts them on. The **Gravedigger** raises whole wrecks to fight beside it. The **Maw** swallows small ships, and the **Trisection** splits into three when it's badly hurt. Fly any of them in skirmish or test mode, or save up for them in survivors.
@@ -93,7 +105,7 @@ All 33 have a trick of their own, and a weak spot that stops it. The **Carrier**
 
 ### Settle it in a skirmish
 
-Set up any battle you like, on up to four sides, with friends, computer ships or both. Fly any ship, boss or station in the game, or build your own with no budget. Sides don't have to be fair. Play to the last side standing, or first to a number of kills.
+Set up any battle you like, on up to eight sides, each with its own colour, with friends, computer ships or both. Can't decide? Let **Random ships** fill the battlefield for you. Fly any ship, boss or station in the game, or build your own with no budget. Sides don't have to be fair. Play to the last side standing, or first to a number of kills.
 
 For a real sense of scale, take a small craft, such as the **Gnat** interceptor, the **Mallet** bomber or the **Skiff** shuttle. A titan is 40 times as long as you.
 
@@ -142,7 +154,7 @@ Lose your ship in co-op survivors and you're not out of it. Pick one of five fig
 - **Hyperspace:** jump across the battlefield, or ram straight through the enemy as a glorious last resort.
 - **Go dark:** switch off the engines, lights and shields and drift. It's no use at all, and it looks great.
 - **Self-destruct:** sirens, a ten-second countdown, and a very large bang.
-- **A ship's computer** that calls out the big moments, in your choice of six voices, from a calm officer to a tin soldier.
+- **A ship's computer** that calls out the big moments, in your choice of six voices, from a calm officer to a quiet mind.
 - **Eight star systems** to fight in, with lava worlds, ringed giants, nebulas and a black hole.
 - **Asteroids** to hide behind, shatter, or harpoon and throw at somebody. Just don't boost into one.
 - **Nebulas:** thick gas hides your ship, charged gas throws lightning between ships, and fuel gas goes up in flames.
@@ -152,6 +164,8 @@ Lose your ship in co-op survivors and you're not out of it. Pick one of five fig
 - **Hardcore co-op survivors:** lose your ship and you lose every upgrade with it.
 - **Discord status** that shows what you're flying, with a Join button for your friends.
 - **Recap and leaderboard** after every game, with titles for the best and the worst flying.
+- **Eleven kinds of campaign mission,** from rescues and bounties to minefields and a wreck about to blow.
+- **108 cosmetics** to win and wear, from a rainbow jump to a solid gold hull.
 - **Test mode:** bring in anything, fly anything, and see what happens.
 - **Xbox and PlayStation controllers,** for flying, fighting and every menu.
 - **Ready sounds** that tell you when a slow weapon can fire again.
@@ -219,7 +233,7 @@ All 241 of them, race by race and all to the same scale. Click the picture to se
 ## Download
 
 - **Windows:** [go to the latest version](https://github.com/GrahO23/Capital-Game/releases/latest). Under **Assets**, click the file that starts with **Capital-Windows**. Ignore the two "Source code" files, which GitHub adds by itself.
-- **Mac:** [download version 0.94](https://github.com/GrahO23/Capital-Game/releases/download/0.94/Capital-Mac-0.94.zip), the newest one for Mac. It can't join online games hosted on Windows with 0.95 yet, because everyone needs the same version.
+- **Mac:** [download version 0.94](https://github.com/GrahO23/Capital-Game/releases/download/0.94/Capital-Mac-0.94.zip), the newest one for Mac. It can't join online games hosted on Windows with 0.97 yet, because everyone needs the same version.
 
 ### On Windows
 
@@ -288,7 +302,7 @@ Plug in or pair an Xbox or PlayStation controller and press a button. The game s
 
 | Xbox | PlayStation | What it does |
 |---|---|---|
-| Left stick | Left stick | Fly where you point. Click it to change the steering |
+| Left stick | Left stick | Fly where you point, and brake when you let go. Click it for the next control style |
 | Right stick | Right stick | Aim |
 | RT / LT / RB / X / Y | R2 / L2 / R1 / Square / Triangle | First to fifth weapon |
 | A | Cross | Speed boost |
@@ -301,6 +315,15 @@ Plug in or pair an Xbox or PlayStation controller and press a button. The game s
 | Menu | Options | Pause |
 
 You'll still need a keyboard to type names and invitations.
+
+That's **twin stick**, the usual style. There are four more under **Controller** in Settings, where you can also set the vibration:
+
+| Style | How it flies |
+|---|---|
+| Lock on | Flick the right stick to choose a target. The guns stay on it and lead their shots |
+| Nose follows aim | The right stick turns the ship and the left one moves it any way, so you can back off while you fire |
+| Glide | The aim settles on enemies and glides from one to the next, and the ship drifts on when you let go |
+| Thrust and turn | Left stick up and down for thrust, sides to turn |
 
 ### Local play
 
