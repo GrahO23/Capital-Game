@@ -230,7 +230,7 @@ Lose your ship in co-op survivors and you're not out of it. Pick one of six figh
 
 ## Every ship, boss and station
 
-All 241 of them, race by race and all to the same scale. Click the picture to see it full size.
+All of them but the new Limpet fighter, race by race and all to the same scale. Click the picture to see it full size.
 
 [![Every ship, boss and station in Capital, by race and to the same scale](images/every-ship-small.jpg)](images/every-ship.jpg)
 
