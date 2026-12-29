@@ -54,7 +54,7 @@ One small ship. Wave after wave of enemies. Haul in the cargo containers they le
 
 Want it faster, slower or completely over the top? Behind the small **Debug** button before a run, sliders set the XP you gain, how much salvage and how many golden pods drop, and how strong the upgrades are, from a quarter of the usual to three times as much. Easier settings pay fewer credits. In co-op, the host sets them for everyone.
 
-Stack a weapon to 6, carry its partner system and grab a pod to turn it into one of **39 super weapons**. Gatlings become the Storm of Iron, the reactor lance the Sunspear, which destroys whatever it touches in one shot, lasers the Prism Beam, and nukes, of course, Doomsday. A small icon under each weapon shows the partner it needs.
+Stack a weapon to 6, carry its partner system and grab a pod to turn it into one of **40 super weapons**. Gatlings become the Storm of Iron, the reactor lance the Sunspear, which destroys whatever it touches in one shot, lasers the Prism Beam, and nukes, of course, Doomsday. A small icon under each weapon shows the partner it needs.
 
 Some upgrades have a catch. Orange **trade-off** cards give more than usual and take something away, like a third more damage for a quarter less hull. Purple **cursed** cards are for the brave: an unstable reactor doubles your damage, but your ship explodes when half its hull is gone.
 
@@ -148,11 +148,11 @@ Lose your ship in co-op survivors and you're not out of it. Pick one of six figh
 ## Features
 
 - **242 ships, bosses and stations** from eleven races, and you can fly every one of them in skirmish and test mode.
-- **Forty-one kinds of weapon.** Gatlings, close-in guns, lasers, ion beams, missiles, torpedoes, mass drivers and nukes, plus thirty-one special weapons: line up one perfect shot with the sniper cannon, spray a hull with hungry nanites, blow up an enemy's own shield around it, throw a burning sun, knock a ship dark with an EMP, spear one on a harpoon and swing it into its friends, or open a black hole.
+- **Forty-two kinds of weapon.** Gatlings, close-in guns, lasers, ion beams, missiles, torpedoes, mass drivers and nukes, plus thirty-two special weapons: throw out cruise missiles that turn on their thrusters and roar across the battlefield, line up one perfect shot with the sniper cannon, spray a hull with hungry nanites, blow up an enemy's own shield around it, throw a burning sun, knock a ship dark with an EMP, spear one on a harpoon and swing it into its friends, or open a black hole.
 - **Eleven mega bosses** that come apart section by section, one for every race.
 - **Thirty-three capital ships,** each with a trick of its own.
 - **A hangar to fill** in survivors, with ten alien races, 121 ships, perks and permanent upgrades to spend your credits on.
-- **Thirty-nine super weapons** to discover in survivors, one for every weapon that takes a slot.
+- **Forty super weapons** to discover in survivors, one for every weapon that takes a slot.
 - **Fifteen ship systems,** including a cloak, a blink drive, boarding pods that try to capture crippled enemies, and a phoenix core that brings you back from the dead.
 - **Enemies with your weapons:** in survivors and the campaign, capital ships bring special weapons and later nukes, and some golden elites have a super weapon.
 - **Ten alien races,** each with its own ships and its own way of fighting.
@@ -182,6 +182,8 @@ Lose your ship in co-op survivors and you're not out of it. Pick one of six figh
 - **Graphics settings** for slower and faster PCs, and you can change any key or button.
 
 ![Twelve of the special weapons](images/special-weapons.jpg)
+
+![A salvo of cruise missiles](images/cruise-missiles.jpg)
 
 ![Six more special weapons, each with its super weapon](images/six-new-weapons.jpg)
 
@@ -292,7 +294,7 @@ The game opens full screen. On Windows, press **F11** for a window, and use **Qu
 | E | Third weapon |
 | F | Fourth weapon |
 | Space | Fifth weapon |
-| Q | Weapons wheel: pick any other weapon or system, move weapons between keys, go dark, or start hyperspace, a ram or self-destruct |
+| Q | Weapons wheel: pick any other weapon or system, switch auto fire on or off, move weapons between keys, go dark, or start hyperspace, a ram or self-destruct |
 | X / B / V | Blink drive / boarding pods / cloak |
 | K / O | Decoy / overcharge |
 | H | Hyperspace: click where to go. H again cancels |
@@ -335,7 +337,7 @@ That's **nose follows aim**, the usual style. There are four more under **Contro
 | Glide | The aim settles on enemies and glides from one to the next, and the ship drifts on when you let go |
 | Thrust and turn | Left stick up and down for thrust, sides to turn |
 
-Turn on **Auto fire** there and every weapon but your first fires by itself. Nuclear missiles, the Siege gun and the ANDY still wait for you.
+Turn on **Auto fire** there, or on the weapons wheel in the middle of a fight, and every weapon but your first fires at your target by itself, with a mouse as well. Under **Weapon keys** on the wheel you can set each weapon to **Auto** or **Manual**. Hold a weapon's key to take over. Nuclear missiles, the Siege gun and the ANDY wait for you unless you set them to Auto.
 
 ### Local play
 
