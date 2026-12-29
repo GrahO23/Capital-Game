@@ -153,7 +153,7 @@ Lose your ship in co-op survivors and you're not out of it. Pick one of six figh
 - **Thirty-three capital ships,** each with a trick of its own.
 - **A hangar to fill** in survivors, with ten alien races, 121 ships, perks and permanent upgrades to spend your credits on.
 - **Forty super weapons** to discover in survivors, one for every weapon that takes a slot.
-- **Fifteen ship systems,** including a cloak, a blink drive, boarding pods that try to capture crippled enemies, and a phoenix core that brings you back from the dead.
+- **Eighteen ship systems,** including a cloak, a blink drive, an emergency jump, an extra shield to swing at missiles, boarding pods that try to capture crippled enemies, and a phoenix core that brings you back from the dead.
 - **Enemies with your weapons:** in survivors and the campaign, capital ships bring special weapons and later nukes, and some golden elites have a super weapon.
 - **Ten alien races,** each with its own ships and its own way of fighting.
 - **Fifty-five space stations,** each with a trick of its own: a siege gun with one enormous cannon, a caged black hole, a clock that turns back time, a giant saw, and a phoenix that rises again.
@@ -297,6 +297,7 @@ The game opens full screen. On Windows, press **F11** for a window, and use **Qu
 | Q | Weapons wheel: pick any other weapon or system, switch auto fire on or off, move weapons between keys, go dark, or start hyperspace, a ram or self-destruct |
 | X / B / V | Blink drive / boarding pods / cloak |
 | K / O | Decoy / overcharge |
+| Y / U / G | Emergency jump / weapon boost / shield boost |
 | H | Hyperspace: click where to go. H again cancels |
 | J | Hyperspace ram: click a direction. **This destroys your ship.** J again cancels |
 | Mouse wheel or trackpad | Zoom |
@@ -306,7 +307,7 @@ The game opens full screen. On Windows, press **F11** for a window, and use **Qu
 | F11 | Full screen or window |
 | Esc | Pause or menu |
 
-The list at the bottom left of the screen shows which key fires what on your ship. X, B, V, K and O only work if your ship has that system. Gatlings, close-in guns and repair crews work by themselves.
+The list at the bottom left of the screen shows which key fires what on your ship. X, B, V, K, O, Y, U and G only work if your ship has that system. Gatlings, close-in guns and repair crews work by themselves.
 
 ### With a controller
 
