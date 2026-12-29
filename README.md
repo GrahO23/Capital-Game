@@ -74,6 +74,10 @@ Wave 30 in survivors belongs to a monster about three times the size of a titan,
 
 ![Ten alien mega bosses](images/mega-bosses.jpg)
 
+Every boss, giant, capital ship and station makes an entrance, with a sting for its race, a title card and a line from your ship's computer.
+
+![The Recompense, a Sethyn station, announces itself](images/title-card.jpg)
+
 ### Fill your hangar
 
 Every run earns credits, even one that ends badly, and what you buy with them is yours for good.
@@ -81,7 +85,7 @@ Every run earns credits, even one that ends badly, and what you buy with them is
 - **Races:** everyone starts out human. Ten alien races are for sale, each with its own way to fight. The Vask board crippled ships and swing enemies about on harpoons, the Hollow raise the ships they destroy, and the Myrr slip through battles under a cloak.
 - **Ships:** start your next run in something bigger. It comes with better weapons, and flattens the early waves.
 - **Capital ships:** three for each race, each with a trick no other ship has.
-- **Perks and upgrades:** take three fighters along, send out drones that weld lost parts back on, add close-in guns to every ship you fly, jump through hyperspace from the first wave, get a fifth card in every choice, or come back once from the dead. You can refund your upgrades in full whenever you like.
+- **Perks and upgrades:** take three fighters along, send out drones that weld lost parts back on, add close-in guns to every ship you fly, blink out of trouble, jump through hyperspace from the first wave, get a fifth card in every choice, or come back once from the dead. You can refund your upgrades in full whenever you like.
 
 Getting too good? Add up to six **challenge levels**, each with a rule against you and 20% more pay. In co-op, everyone gets paid, and with two or more of you, friendly fire pays 20% extra and hardcore 40%.
 
@@ -131,15 +135,15 @@ In co-op survivors, every golden pod is a **jackpot**. Your ships race past on a
 
 ![The reel stops, and one player hits the jackpot](images/jackpot.jpg)
 
-Lose your ship in co-op survivors and you're not out of it. Pick one of five fighters and keep helping: launch torpedoes, repair your friends, drill into an enemy and blow up inside it, clamp on and drain its power, or pretend to be a giant.
+Lose your ship in co-op survivors and you're not out of it. Pick one of six fighters and keep helping: launch torpedoes, repair your friends, drill into an enemy and blow up inside it, clamp on and drain its power, pretend to be a giant, or hold on to a friend's hull and fire a mass driver from their back.
 
-![Choosing a fighter: torpedo, repair, rammer, jammer or decoy](images/choose-your-fighter.jpg)
+![Choosing a fighter: torpedo, repair, rammer, jammer, decoy or cannon](images/choose-your-fighter.jpg)
 
 ---
 
 ## Features
 
-- **241 ships, bosses and stations** from eleven races, and you can fly every one of them in skirmish and test mode.
+- **242 ships, bosses and stations** from eleven races, and you can fly every one of them in skirmish and test mode.
 - **Forty-one kinds of weapon.** Gatlings, close-in guns, lasers, ion beams, missiles, torpedoes, mass drivers and nukes, plus thirty-one special weapons: line up one perfect shot with the sniper cannon, spray a hull with hungry nanites, blow up an enemy's own shield around it, throw a burning sun, knock a ship dark with an EMP, spear one on a harpoon and swing it into its friends, or open a black hole.
 - **Eleven mega bosses** that come apart section by section, one for every race.
 - **Thirty-three capital ships,** each with a trick of its own.
@@ -165,7 +169,7 @@ Lose your ship in co-op survivors and you're not out of it. Pick one of five fig
 - **Twenty-five synth tracks,** from dance to vast and atmospheric, with special ones for capital ships and bosses.
 - **Hardcore co-op survivors:** lose your ship and you lose every upgrade with it.
 - **Discord status** that shows what you're flying, with a Join button for your friends.
-- **Recap and leaderboard** after every game, with titles for the best and the worst flying.
+- **Recap, damage report and leaderboard** after every game, with titles for the best and the worst flying.
 - **Eleven kinds of campaign mission,** from rescues and bounties to minefields and a wreck about to blow.
 - **198 cosmetics** to win and wear, from a rainbow jump to a solid gold hull.
 - **Test mode:** bring in anything, fly anything, and see what happens.
@@ -284,7 +288,7 @@ The game opens full screen. On Windows, press **F11** for a window, and use **Qu
 | E | Third weapon |
 | F | Fourth weapon |
 | Space | Fifth weapon |
-| Q | Weapons wheel: pick any other weapon or system, go dark, or start hyperspace, a ram or self-destruct |
+| Q | Weapons wheel: pick any other weapon or system, move weapons between keys, go dark, or start hyperspace, a ram or self-destruct |
 | X / B / V | Blink drive / boarding pods / cloak |
 | K / O | Decoy / overcharge |
 | H | Hyperspace: click where to go. H again cancels |
@@ -374,7 +378,9 @@ One of you hosts, and the game runs on that person's computer. **Everyone needs 
 
 **The campaign together.** You share one map and vote on where to jump. You each have your own ship, credits and shipyard. If your ship is lost but the others get through, you get it back damaged. The campaign ends if you're all lost in the same battle. It's saved on the host's computer, so the same person should host next time.
 
-**Survivors together.** You each have your own ship and upgrades, and choose your race, ship and perks in the hangar from the lobby. The host sets the difficulty and the rules, and everyone can see them and what they pay. Everyone earns credits. Salvage counts for the whole party, whoever picks it up. Every level gives each of you a choice of four, with 20 seconds to pick, and each golden pod goes to one of you. If you lose your ship, you choose one of five fighters and fly it until the wave is beaten, then get your ship back. The run ends if every ship is lost at once. With **hardcore** switched on in the lobby, a lost ship takes all its upgrades with it and you start again.
+**Your friends' health.** Everyone else on your side is listed at the top left, with their ship and how much of their shields and hull is left.
+
+**Survivors together.** You each have your own ship and upgrades, and choose your race, ship and perks in the hangar from the lobby. The host sets the difficulty and the rules, and everyone can see them and what they pay. Everyone earns credits. Salvage counts for the whole party, whoever picks it up. Every level gives each of you a choice of four, with 20 seconds to pick, and each golden pod goes to one of you. If you lose your ship, you choose one of six fighters and fly it until the wave is beaten, then get your ship back. The run ends if every ship is lost at once. With **hardcore** switched on in the lobby, a lost ship takes all its upgrades with it and you start again.
 
 **Joining late.** Friends can join while a game is going on. In survivors and the campaign they get a ship about as strong as everyone else's, and anyone who left and comes back gets their own. Everyone in the game can copy the invitation from **Lobby code** in the Esc menu.
 
