@@ -82,6 +82,14 @@ Every boss, giant, capital ship and station makes an entrance, with a sting for 
 
 ![The Recompense, a Sethyn station, announces itself](images/title-card.jpg)
 
+### Nine battles with a story
+
+From wave 10 in survivors, a boss wave can turn into something else entirely. Stop a **planet cracker** before it burns through a living world. Get a **refugee convoy** to safety. Shoot the engines off a **runaway dreadnought** so that it misses a colony. Save a **boarded flagship** and it fights beside you, or lose it and it turns on you. Hide from a **dying star**, rob a treasure ship, close a **jump gate**, or hold a station under siege. And then there's the **kaiju**, which is longer than any ship and eats whatever it can catch. Win, and everyone gets a cash bonus. You can start any of them from test mode, too.
+
+![A planet cracker burns into a living world](images/planet-cracker.jpg)
+
+![The kaiju swims through both fleets](images/kaiju.jpg)
+
 ### Fill your hangar
 
 Every run earns credits, even one that ends badly, and what you buy with them is yours for good.
