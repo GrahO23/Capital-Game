@@ -58,6 +58,10 @@ Stack a weapon to 6, carry its partner system and grab a pod to turn it into one
 
 Some upgrades have a catch. Orange **trade-off** cards give more than usual and take something away, like a third more damage for a quarter less hull. Purple **cursed** cards are for the brave: an unstable reactor doubles your damage, but your ship explodes when half its hull is gone.
 
+Every new gun is really fitted. The view swoops in on your ship, the old part is cut loose, and the new one is welded on in a shower of sparks.
+
+![An ion beam is welded on where a missile launcher was](images/upgrade-fitting.jpg)
+
 ![A golden pod offers a cursed card](images/cursed-card.jpg)
 
 ![A golden pod offers a super weapon](images/super-weapon-card.jpg)
@@ -74,7 +78,7 @@ Wave 30 in survivors belongs to a monster about three times the size of a titan,
 
 ![Ten alien mega bosses](images/mega-bosses.jpg)
 
-Every boss, giant, capital ship and station makes an entrance, with a sting for its race, a title card and a line from your ship's computer.
+Every boss, giant, capital ship and station makes an entrance, with a sting for its race and a title card.
 
 ![The Recompense, a Sethyn station, announces itself](images/title-card.jpg)
 
