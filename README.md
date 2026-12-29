@@ -153,7 +153,7 @@ Lose your ship in co-op survivors and you're not out of it. Pick one of six figh
 - **Thirty-three capital ships,** each with a trick of its own.
 - **A hangar to fill** in survivors, with ten alien races, 121 ships, perks and permanent upgrades to spend your credits on.
 - **Forty super weapons** to discover in survivors, one for every weapon that takes a slot.
-- **Eighteen ship systems,** including a cloak, a blink drive, an emergency jump, an extra shield to swing at missiles, boarding pods that try to capture crippled enemies, and a phoenix core that brings you back from the dead.
+- **Eighteen ship systems,** including a cloak, a blink drive, an emergency jump, an extra shield to turn towards the enemy, boarding pods that try to capture crippled enemies, and a phoenix core that brings you back from the dead.
 - **Enemies with your weapons:** in survivors and the campaign, capital ships bring special weapons and later nukes, and some golden elites have a super weapon.
 - **Ten alien races,** each with its own ships and its own way of fighting.
 - **Fifty-five space stations,** each with a trick of its own: a siege gun with one enormous cannon, a caged black hole, a clock that turns back time, a giant saw, and a phoenix that rises again.
