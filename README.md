@@ -188,7 +188,6 @@ Lose your ship in co-op survivors and you're not out of it. Pick one of six figh
 - **198 cosmetics** to win and wear, from a rainbow jump to a solid gold hull.
 - **Test mode:** bring in anything, fly anything, and see what happens.
 - **Xbox and PlayStation controllers,** for flying, fighting and every menu.
-- **Perfect timing:** fire a slow weapon just as its ring turns gold for double damage, or time a jump or a ram the same way.
 - **Ready sounds** that tell you when a slow weapon can fire again.
 - **Graphics settings** for slower and faster PCs, and you can change any key or button.
 
