@@ -42,7 +42,7 @@ Lose your ship and the campaign is over, but your designs and unlocked ships car
 
 Buy a ready-made warship, rip it apart and rebuild it, or design your own from the keel up. Parts sell for exactly what they cost, so go ahead and try something ridiculous.
 
-Or open the **ship builder** from the main menu, where everything is free and a ship can have up to 2,500 cells. Export a design, paste it to a friend, and see whose survives.
+Or open the **ship builder** from the main menu, where everything is free and a ship can have up to 2,500 cells. Shape it with wedges, curves, wings and claws, then dress it with girders, landing decks, cargo and a coat of paint. Export a design, paste it to a friend, and see whose survives.
 
 ![A titan in the shipyard](images/shipyard.jpg)
 
