@@ -179,8 +179,9 @@ Lose your ship in co-op survivors and you're not out of it. Pick one of six figh
 - **Asteroids** to hide behind, shatter, or harpoon and throw at somebody. Just don't boost into one.
 - **Nebulas:** thick gas hides your ship, charged gas throws lightning between ships, and fuel gas goes up in flames.
 - **Ship graveyards:** hide behind dead warships, set off the ones whose reactors still flicker, or raid a broken titan for its golden pod.
+- **A battlefield you can break:** plasma burns wrecks and melts asteroids, nanites eat them, and a harpoon can swing a wreck at somebody.
 - **Ships that show the damage:** hulls burn and trail smoke, and shields crack, spark and shatter.
-- **Twenty-five synth tracks,** from dance to vast and atmospheric, with special ones for capital ships and bosses.
+- **Seventy-five synth tracks,** from dance to vast and atmospheric. Every alien race has five of its own that play when you fight it, with special ones for capital ships and bosses.
 - **Hardcore co-op survivors:** lose your ship and you lose every upgrade with it.
 - **Discord status** that shows what you're flying, with a Join button for your friends.
 - **Recap, damage report and leaderboard** after every game, with titles for the best and the worst flying.
@@ -285,7 +286,7 @@ The game opens full screen. On Windows, press **F11** for a window, and use **Qu
 |---|---|
 | **System** | Windows 10 or 11, 64-bit, or a Mac with macOS 11 or later |
 | **Graphics** | On Windows, a card that supports DirectX 12. On a Mac, best with an Apple chip (M1 or later). The biggest battles need a good one |
-| **Storage** | About 2.5 GB free while you unpack it. The download is about 1.1 GB |
+| **Storage** | About 2.6 GB free while you unpack it. The download is about 1.2 GB |
 | **Controls** | Keyboard and mouse, or an Xbox or PlayStation controller |
 | **Co-op** | An internet connection, and the same version of the game for everyone |
 
