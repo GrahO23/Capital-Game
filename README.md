@@ -54,7 +54,9 @@ One small ship. Wave after wave of enemies. Haul in the cargo containers they le
 
 Want it faster, slower or completely over the top? Behind the small **Debug** button before a run, sliders set the XP you gain, how much salvage and how many golden pods drop, and how strong the upgrades are, from a quarter of the usual to three times as much. Easier settings pay fewer credits. In co-op, the host sets them for everyone.
 
-Stack a weapon to 6, carry its partner system and grab a pod to turn it into one of **40 super weapons**. Gatlings become the Storm of Iron, the reactor lance the Sunspear, which destroys whatever it touches in one shot, lasers the Prism Beam, and nukes, of course, Doomsday. A small icon under each weapon shows the partner it needs.
+Stack a weapon to 6, carry its partner system and grab a pod to turn it into one of **40 super weapons**. Gatlings become the Storm of Iron, the reactor lance the Sunspear, which destroys whatever it touches in one shot, lasers the Prism Beam, and nukes, of course, Doomsday. A small icon above each weapon shows the partner it needs.
+
+Weapons belong to families, and pink **rule cards** pair a family with an enemy in trouble: double beam damage to ships with no power, say, or triple damage from fire on one that nanites are eating. Add a rare **doctrine** and it all multiplies. Kill quickly and a **kill chain** builds, worth up to twice the credits. Keep an eye out for rare finds too: an **overdrive core** runs your ship at full tilt for ten seconds, and a golden **bullion vault** holds a small fortune. And when it all ends, the game tells you just how close you were.
 
 Some upgrades have a catch. Orange **trade-off** cards give more than usual and take something away, like a third more damage for a quarter less hull. Purple **cursed** cards are for the brave: an unstable reactor doubles your damage, but your ship explodes when half its hull is gone.
 
@@ -186,6 +188,7 @@ Lose your ship in co-op survivors and you're not out of it. Pick one of six figh
 - **198 cosmetics** to win and wear, from a rainbow jump to a solid gold hull.
 - **Test mode:** bring in anything, fly anything, and see what happens.
 - **Xbox and PlayStation controllers,** for flying, fighting and every menu.
+- **Perfect timing:** fire a slow weapon just as its ring turns gold for double damage, or time a jump or a ram the same way.
 - **Ready sounds** that tell you when a slow weapon can fire again.
 - **Graphics settings** for slower and faster PCs, and you can change any key or button.
 
