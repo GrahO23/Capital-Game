@@ -349,7 +349,7 @@ That's **nose follows aim**, the usual style. There are four more under **Contro
 | Glide | The aim settles on enemies and glides from one to the next, and the ship drifts on when you let go |
 | Thrust and turn | Left stick up and down for thrust, sides to turn |
 
-Turn on **Auto fire** there, or on the weapons wheel in the middle of a fight, and every weapon but your first fires at your target by itself, with a mouse as well. Under **Weapon keys** on the wheel you can set each weapon to **Auto** or **Manual**. Hold a weapon's key to take over. Nuclear missiles, the Siege gun and the ANDY wait for you unless you set them to Auto.
+Turn on **Auto fire** there, or on the weapons wheel in the middle of a fight, and every weapon but your first fires at your target by itself, with a mouse as well. Under **Weapon keys** on the wheel you can set each weapon to **Auto** or **Manual**, and each ship remembers. Hold a weapon's key to take over. Nuclear missiles, the Siege gun and the ANDY wait for you unless you set them to Auto.
 
 ### Local play
 
