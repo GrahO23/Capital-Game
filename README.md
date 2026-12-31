@@ -149,7 +149,7 @@ In co-op survivors, every golden pod is a **jackpot**. Your ships race past on a
 
 ![The reel stops, and one player hits the jackpot](images/jackpot.jpg)
 
-Lose your ship in co-op survivors and you're not out of it. Pick one of six fighters and keep helping: launch torpedoes, repair your friends, drill into an enemy and blow up inside it, clamp on and drain its power, pretend to be a giant, or hold on to a friend's hull and fire a mass driver from their back.
+Lose your ship in co-op survivors and you're not out of it. Pick one of six fighters and keep helping: launch torpedoes, repair your friends, drill into an enemy and blow up inside it, clamp on and drain its power, pretend to be a giant, or hold on to a friend's hull and fire a mass driver from their back. You choose which friend you jump in beside, too.
 
 ![Choosing a fighter: torpedo, repair, rammer, jammer, decoy or cannon](images/choose-your-fighter.jpg)
 
