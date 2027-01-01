@@ -8,7 +8,7 @@
 
 Start in a tiny corvette. Finish at the helm of a titan. Go alone, team up with friends, or blow them out of the sky.
 
-## ⬇ Download for [Windows](https://github.com/GrahO23/Capital-Game/releases/latest) or [Mac](https://github.com/GrahO23/Capital-Game/releases/download/0.94/Capital-Mac-0.94.zip)
+## ⬇ Download for [Windows](https://github.com/GrahO23/Capital-Game/releases/latest) or [Mac](https://github.com/GrahO23/Capital-Game/releases/latest)
 
 **Free. No account, no installer.** &nbsp;·&nbsp; [How to install](#download) &nbsp;·&nbsp; [Controls](#controls) &nbsp;·&nbsp; [Play with friends](#play-with-friends) &nbsp;·&nbsp; [Every ship](#every-ship-boss-and-station)
 
@@ -145,7 +145,7 @@ For a real sense of scale, take a small craft, such as the **Gnat** interceptor,
 
 Two to five of you can play the campaign, survivors or skirmish online, together or against each other. In the campaign you share a star map and vote on where to jump, each with your own ship and your own credits. Afterwards the recap crowns the best player, and the host's leaderboard remembers it. Everyone picks a colour for their ship in the co-op lobby. Friends can even join in the middle of a battle, or straight from your **Discord** status. Feeling brave? Turn on friendly fire.
 
-In co-op survivors, every golden pod is a **jackpot**. Your ships race past on a reel until it stops on one lucky player, who picks a golden card while everyone else watches. Each one you miss raises your chance of winning the next.
+In co-op survivors, golden pods from bosses, bases and set pieces give every player their own golden cards. An elite's golden pod is a **jackpot**: your ships race past on a reel until it stops on one lucky player, who picks a golden card while everyone else watches. Each one you miss raises your chance of winning the next.
 
 ![The reel stops, and one player hits the jackpot](images/jackpot.jpg)
 
@@ -256,7 +256,7 @@ All of them but the new Limpet fighter, race by race and all to the same scale. 
 ## Download
 
 - **Windows:** [go to the latest version](https://github.com/GrahO23/Capital-Game/releases/latest). Under **Assets**, click the file that starts with **Capital-Windows**. Ignore the two "Source code" files, which GitHub adds by itself.
-- **Mac:** [download version 0.94](https://github.com/GrahO23/Capital-Game/releases/download/0.94/Capital-Mac-0.94.zip), the newest one for Mac. It can't join online games with the latest Windows version yet, because everyone needs the same one.
+- **Mac:** [the same page](https://github.com/GrahO23/Capital-Game/releases/latest), but click the file that starts with **Capital-Mac**. Mac and Windows players can play online together, as long as everyone has the same version.
 
 ### On Windows
 
@@ -286,7 +286,7 @@ The game opens full screen. On Windows, press **F11** for a window, and use **Qu
 |---|---|
 | **System** | Windows 10 or 11, 64-bit, or a Mac with macOS 11 or later |
 | **Graphics** | On Windows, a card that supports DirectX 12. On a Mac, best with an Apple chip (M1 or later). The biggest battles need a good one |
-| **Storage** | About 2.6 GB free while you unpack it. The download is about 1.2 GB |
+| **Storage** | About 2.7 GB free while you unpack it. The download is about 1.2 GB for Windows and 1.3 GB for Mac |
 | **Controls** | Keyboard and mouse, or an Xbox or PlayStation controller |
 | **Co-op** | An internet connection, and the same version of the game for everyone |
 
@@ -349,7 +349,7 @@ That's **nose follows aim**, the usual style. There are four more under **Contro
 | Glide | The aim settles on enemies and glides from one to the next, and the ship drifts on when you let go |
 | Thrust and turn | Left stick up and down for thrust, sides to turn |
 
-Turn on **Auto fire** there, or on the weapons wheel in the middle of a fight, and every weapon but your first fires at your target by itself, with a mouse as well. Under **Weapon keys** on the wheel you can set each weapon to **Auto** or **Manual**, and each ship remembers. Fired by hand, even weapons that need a target go where you point. Hold a weapon's key to take over. Nuclear missiles, the Siege gun and the ANDY wait for you unless you set them to Auto.
+Turn on **Auto fire** there, or on the weapons wheel in the middle of a fight, and your weapons fire at your target by themselves, with a mouse as well: all of them, or all but your first if you choose **Non primary**. Under **Weapon keys** on the wheel you can set each weapon to **Auto** or **Manual**, and each ship remembers. Fired by hand, even weapons that need a target go where you point. Hold a weapon's key to take over. Nuclear missiles, the Siege gun and the ANDY wait for you unless you set them to Auto.
 
 ### Local play
 
@@ -398,7 +398,7 @@ One of you hosts, and the game runs on that person's computer. **Everyone needs 
 
 **Your friends' health.** Everyone else on your side is listed at the top left, with their ship and how much of their shields and hull is left.
 
-**Survivors together.** You each have your own ship and upgrades, and choose your race, ship and perks in the hangar from the lobby. The host sets the difficulty and the rules, and everyone can see them and what they pay. Everyone earns credits. Salvage counts for the whole party, whoever picks it up. Every level gives each of you a choice of four, with 20 seconds to pick, and each golden pod goes to one of you. If you lose your ship, you choose one of six fighters and fly it until the wave is beaten, then get your ship back. The run ends if every ship is lost at once. With **hardcore** switched on in the lobby, a lost ship takes all its upgrades with it and you start again.
+**Survivors together.** You each have your own ship and upgrades, and choose your race, ship and perks in the hangar from the lobby. The host sets the difficulty and the rules, and everyone can see them and what they pay. Everyone earns credits. Salvage counts for the whole party, whoever picks it up. Every level gives each of you a choice of four, with 20 seconds to pick, golden pods from bosses, bases and set pieces give everyone a golden choice, and an elite's goes to one of you. If you lose your ship, you choose one of six fighters and fly it until the wave is beaten, then get your ship back. The run ends if every ship is lost at once. With **hardcore** switched on in the lobby, a lost ship takes all its upgrades with it and you start again.
 
 **Joining late.** Friends can join while a game is going on. In survivors and the campaign they get a ship about as strong as everyone else's, and anyone who left and comes back gets their own. Everyone in the game can copy the invitation from **Lobby code** in the Esc menu.
 
