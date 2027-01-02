@@ -50,11 +50,13 @@ Or open the **ship builder** from the main menu, where everything is free and a 
 
 ### Survive the waves
 
-One small ship. Wave after wave of enemies. Haul in the cargo containers they leave with your tractor beam to level up, choose one of four upgrades each time, and grow from a corvette into a monster. Your ship only has room for so many weapons and systems, so choose what to stack and what to give up. Each extra copy of a bonus adds a little less, and from wave 11 the enemy gets tougher fast. Don't like the cards? You get two re-rolls every ten waves and up to five bans a run, or you can skip. Hunt the golden elites for their golden pods, which hold the rarest upgrades, but be quick, because they burn out. Bosses arrive every fifth wave, a mega boss waits at wave 30, and from wave 8 you'll be sent to attack enemy space stations. In too deep? Jump away, and you have about 10 seconds before they come after you. Choose Easy, Normal, Hard or Brutal.
+One small ship. Wave after wave of enemies. Haul in the cargo containers they leave with your tractor beam to level up, choose one of four upgrades each time, and grow from a corvette into a monster. Your ship only has room for so many weapons and systems, so choose what to stack and what to give up. Each extra copy of a bonus adds a little less, and from wave 11 the enemy gets tougher fast. A banner on each card says what it does for your ship, and a violet edge marks the ones that work with what you already have. Don't like the cards? You get two re-rolls every ten waves and up to five bans a run, or you can skip. Hunt the golden elites for their golden pods, which hold the rarest upgrades, but be quick, because they burn out. Bosses arrive every fifth wave, a mega boss waits at wave 30, and from wave 8 you'll be sent to attack enemy space stations. In too deep? Jump away, and you have about 10 seconds before they come after you. Choose Easy, Normal, Hard or Brutal.
+
+![Four upgrade cards: two that work with what the ship has, one that replaces a system, and one that upgrades its armour](images/upgrade-cards.jpg)
 
 Want it faster, slower or completely over the top? Behind the small **Debug** button before a run, sliders set the XP you gain, how much salvage and how many golden pods drop, and how strong the upgrades are, from a quarter of the usual to three times as much. Easier settings pay fewer credits. In co-op, the host sets them for everyone.
 
-Stack a weapon to 6, carry its partner system and grab a pod to turn it into one of **40 super weapons**. Gatlings become the Storm of Iron, the reactor lance the Sunspear, which destroys whatever it touches in one shot, lasers the Prism Beam, and nukes, of course, Doomsday. A small icon above each weapon shows the partner it needs.
+Stack a weapon to 6, carry its partner system and grab a pod to turn it into one of **43 super weapons**. Gatlings become the Storm of Iron, the reactor lance the Sunspear, which destroys whatever it touches in one shot, lasers the Prism Beam, and nukes, of course, Doomsday. A small icon above each weapon shows the partner it needs.
 
 Weapons belong to families, and pink **rule cards** pair a family with an enemy in trouble: double beam damage to ships with no power, say, or triple damage from fire on one that nanites are eating. Add a rare **doctrine** and it all multiplies. Kill quickly and a **kill chain** builds, worth up to twice the credits. Keep an eye out for rare finds too: an **overdrive core** runs your ship at full tilt for ten seconds, and a golden **bullion vault** holds a small fortune. And when it all ends, the game tells you just how close you were.
 
@@ -78,7 +80,7 @@ Wave 30 in survivors belongs to a monster about three times the size of a titan,
 
 ![The Sovereign, the human mega boss, against a titan](images/sovereign.jpg)
 
-![Ten alien mega bosses](images/mega-bosses.jpg)
+![Ten of the alien mega bosses](images/mega-bosses.jpg)
 
 Every boss, giant, capital ship and station makes an entrance, with a sting for its race and a title card.
 
@@ -96,7 +98,7 @@ From wave 10 in survivors, a boss wave can turn into something else entirely. St
 
 Every run earns credits, even one that ends badly, and what you buy with them is yours for good.
 
-- **Races:** everyone starts out human. Ten alien races are for sale, each with its own way to fight. The Vask board crippled ships and swing enemies about on harpoons, the Hollow raise the ships they destroy, and the Myrr slip through battles under a cloak.
+- **Races:** everyone starts out human. Thirteen alien races are for sale, each with its own way to fight. The Vask board crippled ships and swing enemies about on harpoons, the Hollow raise the ships they destroy, and the Myrr slip through battles under a cloak.
 - **Ships:** start your next run in something bigger. It comes with better weapons, and flattens the early waves.
 - **Capital ships:** three for each race, each with a trick no other ship has.
 - **Perks and upgrades:** take three fighters along, send out drones that weld lost parts back on, add close-in guns to every ship you fly, blink out of trouble, jump through hyperspace from the first wave, get a fifth card in every choice, or come back once from the dead. You can refund your upgrades in full whenever you like.
@@ -157,16 +159,16 @@ Lose your ship in co-op survivors and you're not out of it. Pick one of six figh
 
 ## Features
 
-- **242 ships, bosses and stations** from eleven races, and you can fly every one of them in skirmish and test mode.
-- **Forty-two kinds of weapon.** Gatlings, close-in guns, lasers, ion beams, missiles, torpedoes, mass drivers and nukes, plus thirty-two special weapons: throw out cruise missiles that turn on their thrusters and roar across the battlefield, line up one perfect shot with the sniper cannon, spray a hull with hungry nanites, blow up an enemy's own shield around it, throw a burning sun, knock a ship dark with an EMP, spear one on a harpoon and swing it into its friends, or open a black hole.
-- **Eleven mega bosses** that come apart section by section, one for every race.
-- **Thirty-three capital ships,** each with a trick of its own.
-- **A hangar to fill** in survivors, with ten alien races, 121 ships, perks and permanent upgrades to spend your credits on.
-- **Forty super weapons** to discover in survivors, one for every weapon that takes a slot.
+- **302 ships, bosses and stations** from fourteen races, and you can fly every one of them in skirmish and test mode.
+- **Forty-five kinds of weapon.** Gatlings, close-in guns, lasers, ion beams, missiles, torpedoes, mass drivers and nukes, plus thirty-five special weapons: throw out cruise missiles that turn on their thrusters and roar across the battlefield, line up one perfect shot with the sniper cannon, spray a hull with hungry nanites, blow up an enemy's own shield around it, throw a burning sun, knock a ship dark with an EMP, spear one on a harpoon and swing it into its friends, send a swarm through a fleet and back, freeze a ship solid with a brine cannon, or open a black hole.
+- **Fourteen mega bosses** that come apart section by section, one for every race.
+- **Forty-two capital ships,** each with a trick of its own.
+- **A hangar to fill** in survivors, with thirteen alien races, 154 ships, perks and permanent upgrades to spend your credits on.
+- **Forty-three super weapons** to discover in survivors, one for every weapon that takes a slot.
 - **Nineteen ship systems,** including a cloak, a scavenger that bolts drifting scrap onto your hull, a blink drive, an emergency jump, an extra shield to turn towards the enemy, boarding pods that try to capture crippled enemies, and a phoenix core that brings you back from the dead.
 - **Enemies with your weapons:** in survivors and the campaign, capital ships bring special weapons and later nukes, and some golden elites have a super weapon.
-- **Ten alien races,** each with its own ships and its own way of fighting.
-- **Fifty-five space stations,** each with a trick of its own: a siege gun with one enormous cannon, a caged black hole, a clock that turns back time, a giant saw, and a phoenix that rises again.
+- **Thirteen alien races,** each with its own ships and its own way of fighting.
+- **Sixty-seven space stations,** each with a trick of its own: a siege gun with one enormous cannon, a caged black hole, a clock that turns back time, a giant saw, and a phoenix that rises again.
 - **An encyclopaedia** that tells how the war began, with a chapter on every race and a tale for every ship, station, weapon and upgrade. It has a dry sense of humour, footnotes, and small live battles that show things at work.
 - **The ANDY,** a tractor beam mine that drags enemy ships into a heap and draws their fire.
 - **Local play** for two to four on one screen, with controllers.
@@ -181,7 +183,7 @@ Lose your ship in co-op survivors and you're not out of it. Pick one of six figh
 - **Ship graveyards:** hide behind dead warships, set off the ones whose reactors still flicker, or raid a broken titan for its golden pod.
 - **A battlefield you can break:** plasma burns wrecks and melts asteroids, nanites eat them, and a harpoon can swing a wreck at somebody.
 - **Ships that show the damage:** hulls burn and trail smoke, and shields crack, spark and shatter.
-- **Seventy-five synth tracks,** from dance to vast and atmospheric. Every alien race has five of its own that play when you fight it, with special ones for capital ships and bosses.
+- **Ninety synth tracks,** from dance to vast and atmospheric. Every alien race has five of its own that play when you fight it, with special ones for capital ships and bosses.
 - **Hardcore co-op survivors:** lose your ship and you lose every upgrade with it.
 - **Discord status** that shows what you're flying, with a Join button for your friends.
 - **Recap, damage report and leaderboard** after every game, with titles for the best and the worst flying.
@@ -234,8 +236,13 @@ Lose your ship in co-op survivors and you're not out of it. Pick one of six figh
 | **Cindari** | Burning ships that get faster and angrier as you hurt them, then die in a huge explosion |
 | **Myrr** | Ghosts that cloak, slip in behind you and strike |
 | **Visceri** | Warships of living meat and bone. They bleed when you hit them, and the blood burns whatever flies through it |
+| **Skirr** | Hundreds of little ships pretending to be one big one. Hit them hard and they scatter, let your shots fly through, and come back together behind you |
+| **Maren** | Iron and glass hulls full of dark ocean. Crack one and the water jets out, shoves ships about and freezes them solid |
+| **Orrery** | Broken rings turning round a tiny black hole. Shells that come near bend away, and they throw the rocks around you back at you |
 
-![Five of the enemy races](images/new-races.jpg)
+![The Skirr, the Maren and the Orrery: three ships and a station of each](images/three-new-races.jpg)
+
+![Five of the other enemy races](images/new-races.jpg)
 
 ![The Visceri, who bleed](images/visceri.jpg)
 
@@ -247,7 +254,7 @@ Lose your ship in co-op survivors and you're not out of it. Pick one of six figh
 
 ## Every ship, boss and station
 
-All of them but the new Limpet fighter, race by race and all to the same scale. Click the picture to see it full size.
+All 302 of them, race by race and all to the same scale. Click the picture to see it full size.
 
 [![Every ship, boss and station in Capital, by race and to the same scale](images/every-ship-small.jpg)](images/every-ship.jpg)
 
@@ -286,7 +293,7 @@ The game opens full screen. On Windows, press **F11** for a window, and use **Qu
 |---|---|
 | **System** | Windows 10 or 11, 64-bit, or a Mac with macOS 11 or later |
 | **Graphics** | On Windows, a card that supports DirectX 12. On a Mac, best with an Apple chip (M1 or later). The biggest battles need a good one |
-| **Storage** | About 2.7 GB free while you unpack it. The download is about 1.2 GB for Windows and 1.3 GB for Mac |
+| **Storage** | About 3.2 GB free while you unpack it. The download is about 1.5 GB |
 | **Controls** | Keyboard and mouse, or an Xbox or PlayStation controller |
 | **Co-op** | An internet connection, and the same version of the game for everyone |
 
